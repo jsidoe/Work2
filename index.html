@@ -1468,4 +1468,3389 @@
 
     .folder-tab-del {
       font-size: 14px;
-      font-
+      font-weight: 700;
+      color: var(--text-tertiary);
+      padding: 8px 10px 8px 4px;
+      cursor: pointer;
+      line-height: 1;
+    }
+
+    .folder-tab-wrap.active .folder-tab-del {
+      color: var(--accent-fg);
+      opacity: 0.72;
+    }
+
+    /* 폴더 내 저장된 운동 칩 목록 (x 삭제 버튼 제거, 꾹 누르기) */
+    .saved-items-box {
+      background-color: var(--bg-surface);
+      border-radius: 18px;
+      padding: 14px;
+      margin-bottom: 20px;
+      min-height: 76px;
+    }
+
+    .saved-items-guide {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--text-tertiary);
+      margin-bottom: 10px;
+    }
+
+    .preset-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .preset-chip-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background-color: var(--bg-elevated);
+      color: var(--text-primary);
+      font-size: 14px;
+      font-weight: 600;
+      padding: 9px 13px;
+      border-radius: 12px;
+      cursor: pointer;
+      user-select: none;
+      -webkit-user-select: none;
+      -webkit-touch-callout: none;
+      touch-action: pan-y;
+      transition: transform 0.12s ease, background-color 0.15s ease;
+    }
+
+    .preset-chip-btn.pressing {
+      transform: scale(0.94);
+      background-color: var(--bg-surface-strong);
+    }
+
+    .chip-folder-badge {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--accent-soft-text);
+      background-color: var(--accent-soft);
+      padding: 2px 6px;
+      border-radius: 6px;
+    }
+
+    /* 통계 화면 */
+    .stats-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    .stat-box {
+      background-color: var(--bg-surface);
+      border-radius: 22px;
+      padding: 18px 16px;
+    }
+
+    .stat-label {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-tertiary);
+      margin-bottom: 8px;
+    }
+
+    .stat-value {
+      font-size: 23px;
+      font-weight: 800;
+      color: var(--text-primary);
+      letter-spacing: -0.03em;
+    }
+
+    .stat-unit {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-secondary);
+      margin-left: 2px;
+    }
+
+    /* 통계: 방사형 그래프 */
+    .radar-controls {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .radar-segment-row {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 6px;
+      background-color: var(--bg-elevated);
+      padding: 4px;
+      border-radius: 13px;
+    }
+
+    .radar-seg-btn {
+      height: 32px;
+      border-radius: 9px;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--text-secondary);
+      cursor: pointer;
+      transition: background-color 0.15s, color 0.15s;
+    }
+
+    .radar-seg-btn.active {
+      background-color: var(--accent-primary);
+      color: var(--accent-fg);
+    }
+
+    .radar-svg-wrap {
+      width: 100%;
+      display: flex;
+      justify-content: center;
+      margin: 4px 0 12px;
+    }
+
+    .radar-svg {
+      width: 100%;
+      max-width: 340px;
+      height: auto;
+      display: block;
+    }
+
+    .radar-breakdown-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      padding-top: 8px;
+      border-top: 1px solid var(--border-hairline);
+    }
+
+    .radar-breakdown-item {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .radar-breakdown-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 13px;
+      font-weight: 700;
+      gap: 8px;
+    }
+
+    .radar-breakdown-name {
+      color: var(--text-primary);
+      min-width: 0;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .radar-breakdown-val {
+      color: var(--text-secondary);
+      font-weight: 600;
+      flex-shrink: 0;
+    }
+
+    .radar-bar-track {
+      width: 100%;
+      height: 7px;
+      background-color: var(--bg-surface-strong);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .radar-bar-fill {
+      height: 100%;
+      background-color: var(--accent-primary);
+      border-radius: 999px;
+      transition: width 0.25s ease;
+    }
+
+    .radar-note {
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--text-tertiary);
+      margin-top: 10px;
+      line-height: 1.45;
+      text-align: center;
+    }
+
+    .bar-chart {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      height: 120px;
+      padding-top: 16px;
+      gap: 10px;
+    }
+
+    .bar-col {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      height: 100%;
+      justify-content: flex-end;
+    }
+
+    .bar-fill {
+      width: 100%;
+      max-width: 34px;
+      background-color: var(--accent-primary);
+      border-radius: 10px 10px 6px 6px;
+      min-height: 6px;
+      transition: height 0.25s ease;
+    }
+
+    .bar-fill.empty {
+      background-color: var(--bg-surface-strong);
+    }
+
+    .bar-label {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-tertiary);
+    }
+
+    .pr-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px 0;
+      border-bottom: 1px solid var(--border-hairline);
+    }
+
+    .pr-item:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .pr-name {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+
+    .pr-sub {
+      font-size: 12px;
+      color: var(--text-tertiary);
+      margin-top: 3px;
+    }
+
+    .pr-weight {
+      font-size: 20px;
+      font-weight: 800;
+      color: var(--text-primary);
+    }
+
+    /* 설정 화면 */
+    .settings-section-title {
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--text-primary);
+      margin-bottom: 4px;
+      letter-spacing: -0.02em;
+    }
+
+    .settings-section-desc {
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--text-tertiary);
+      margin-bottom: 16px;
+    }
+
+    .theme-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    .theme-option-card {
+      background-color: var(--bg-elevated);
+      border-radius: 16px;
+      padding: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      cursor: pointer;
+      border: 2px solid transparent;
+      text-align: left;
+      transition: border-color 0.15s, transform 0.1s;
+    }
+
+    .theme-option-card:active {
+      transform: scale(0.98);
+    }
+
+    .theme-option-card.active {
+      border-color: var(--accent-primary);
+    }
+
+    .theme-option-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+
+    .theme-swatch {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #FFFFFF;
+      font-size: 13px;
+      font-weight: 800;
+    }
+
+    .theme-name {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+
+    .theme-sub {
+      font-size: 11px;
+      font-weight: 500;
+      color: var(--text-tertiary);
+      margin-top: 2px;
+    }
+
+    .setting-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px 0;
+      border-bottom: 1px solid var(--border-hairline);
+      gap: 12px;
+    }
+
+    .setting-row:first-of-type {
+      padding-top: 4px;
+    }
+
+    .setting-row:last-of-type {
+      border-bottom: none;
+      padding-bottom: 2px;
+    }
+
+    .setting-row-label {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+
+    .setting-row-sub {
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--text-tertiary);
+      margin-top: 2px;
+    }
+
+    .stepper-control {
+      display: inline-flex;
+      align-items: center;
+      background-color: var(--bg-elevated);
+      border-radius: 12px;
+      padding: 3px;
+      gap: 4px;
+      flex-shrink: 0;
+    }
+
+    .stepper-btn {
+      width: 30px;
+      height: 30px;
+      border-radius: 9px;
+      background-color: var(--bg-surface);
+      color: var(--text-primary);
+      font-size: 16px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+    }
+
+    .stepper-btn:active {
+      background-color: var(--bg-surface-strong);
+    }
+
+    .stepper-val {
+      min-width: 54px;
+      text-align: center;
+      font-size: 14px;
+      font-weight: 800;
+      color: var(--text-primary);
+    }
+
+    .segment-group {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 6px;
+      background-color: var(--bg-elevated);
+      padding: 5px;
+      border-radius: 14px;
+      margin-top: 10px;
+    }
+
+    .segment-group.five-cols {
+      grid-template-columns: repeat(5, 1fr);
+    }
+
+    .segment-btn {
+      height: 34px;
+      border-radius: 10px;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--text-secondary);
+      cursor: pointer;
+      transition: background-color 0.15s, color 0.15s;
+    }
+
+    .segment-btn.active {
+      background-color: var(--accent-primary);
+      color: var(--accent-fg);
+    }
+
+    .test-sound-btn {
+      height: 30px;
+      padding: 0 11px;
+      border-radius: 9px;
+      background-color: var(--bg-elevated);
+      color: var(--text-primary);
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .test-sound-btn:active {
+      background-color: var(--bg-surface-strong);
+    }
+
+    .toggle-switch {
+      width: 48px;
+      height: 28px;
+      border-radius: 999px;
+      background-color: var(--bg-surface-strong);
+      padding: 3px;
+      cursor: pointer;
+      transition: background-color 0.2s;
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+    }
+
+    .toggle-switch.on {
+      background-color: var(--accent-primary);
+    }
+
+    .toggle-knob {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background-color: #FFFFFF;
+      transition: transform 0.2s, background-color 0.2s;
+    }
+
+    .toggle-switch.on .toggle-knob {
+      transform: translateX(20px);
+      background-color: var(--accent-fg);
+    }
+
+    .data-btn-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+
+    .data-action-btn {
+      height: 44px;
+      border-radius: 14px;
+      background-color: var(--bg-elevated);
+      color: var(--text-primary);
+      font-size: 14px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+    }
+
+    .data-action-btn:active {
+      background-color: var(--bg-surface-strong);
+    }
+
+    .data-action-btn.full {
+      width: 100%;
+      margin-bottom: 8px;
+    }
+
+    .data-action-btn.danger {
+      width: 100%;
+      color: var(--danger-text);
+      background-color: var(--danger-bg);
+    }
+
+    /* 토스트 메시지 */
+    .toast {
+      position: fixed;
+      top: calc(var(--safe-top) + 16px);
+      left: 50%;
+      transform: translateX(-50%) translateY(-20px);
+      background-color: var(--accent-primary);
+      color: var(--accent-fg);
+      font-size: 14px;
+      font-weight: 600;
+      padding: 12px 20px;
+      border-radius: 999px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s, transform 0.2s;
+      z-index: 100;
+      white-space: nowrap;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+  </style>
+</head>
+<body>
+  <div id="toast" class="toast"></div>
+
+  <main class="app-shell">
+    <!-- 1. 처음 시작화면 (달력 + 운동 시작 / 루틴·통계 / 설정) -->
+    <section id="view-home" class="view active">
+      <header class="top-bar">
+        <h1 class="page-title">운동 기록</h1>
+        <span id="monthly-streak-badge" class="pill-badge">이번 달 0일</span>
+      </header>
+
+      <div class="card">
+        <div class="calendar-header">
+          <h2 id="calendar-month-label" class="calendar-month">2026년 12월</h2>
+          <div class="calendar-nav">
+            <button type="button" class="cal-nav-btn" id="prev-month-btn" aria-label="이전 달">&lt;</button>
+            <button type="button" class="cal-nav-btn" id="next-month-btn" aria-label="다음 달">&gt;</button>
+          </div>
+        </div>
+        <div class="weekdays">
+          <span>일</span><span>월</span><span>화</span><span>수</span><span>목</span><span>금</span><span>토</span>
+        </div>
+        <div id="calendar-days-grid" class="days-grid"></div>
+      </div>
+
+      <div class="card">
+        <div class="summary-header">
+          <span id="selected-date-label" class="summary-date">12월 30일 운동</span>
+          <span id="selected-date-meta" class="summary-meta">기록 없음</span>
+        </div>
+        <div id="selected-date-summary" class="summary-list"></div>
+      </div>
+
+      <div class="home-actions">
+        <button type="button" id="btn-start-workout" class="btn-primary-large">운동 시작</button>
+        <div class="home-sub-actions">
+          <button type="button" id="btn-open-routine" class="btn-secondary-large">루틴</button>
+          <button type="button" id="btn-open-stats" class="btn-secondary-large">통계</button>
+        </div>
+        <button type="button" id="btn-open-settings" class="btn-tertiary-wide">설정</button>
+      </div>
+    </section>
+
+    <!-- 2. 루틴 관리 화면 -->
+    <section id="view-routine" class="view">
+      <header class="top-bar">
+        <button type="button" id="btn-routine-back" class="icon-back-btn" aria-label="뒤로 가기">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="15 18 9 12 15 6"></polyline>
+          </svg>
+        </button>
+        <h1 class="page-title" style="font-size: 22px;">운동 루틴</h1>
+        <span id="routine-current-count" class="pill-badge">0종목</span>
+      </header>
+
+      <div id="routine-split-tabs" class="routine-split-tabs"></div>
+
+      <div class="routine-add-bar">
+        <input type="text" id="routine-ex-name" class="routine-text-input" placeholder="루틴에 추가할 운동 종목 이름" autocomplete="off" />
+        <button type="button" id="btn-add-routine-item" class="routine-add-submit">추가</button>
+      </div>
+
+      <div id="routine-items-list"></div>
+    </section>
+
+    <!-- 3. 운동 시작 화면 -->
+    <section id="view-workout" class="view">
+      <div class="workout-top-bar">
+        <button type="button" id="btn-workout-back" class="icon-back-btn" aria-label="뒤로 가기">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="15 18 9 12 15 6"></polyline>
+          </svg>
+        </button>
+        <div class="workout-top-right">
+          <button type="button" id="btn-open-load-routine" class="load-routine-btn">루틴 불러오기</button>
+          <button type="button" id="btn-finish-workout" class="finish-btn">기록 저장</button>
+        </div>
+      </div>
+
+      <div class="workout-date-banner">
+        <span id="workout-date-title" class="workout-date-text">2026년 12월 30일 운동</span>
+        <div class="total-timer-controls">
+          <button type="button" id="workout-total-time-badge" class="total-time-badge" title="탭하여 총 운동 시간 일시정지/재개">
+            <span id="workout-timer-icon">⏸</span>
+            <span id="workout-total-time-text">총 00:00</span>
+          </button>
+          <button type="button" id="btn-reset-total-timer" class="total-time-reset-btn" title="총 운동 시간 초기화">초기화</button>
+        </div>
+      </div>
+
+      <div class="workout-column-header">
+        <span class="column-labels">운동 종목 / 세트 기록</span>
+        <button type="button" id="btn-header-add" class="header-plus-btn" aria-label="운동 종목 추가">+</button>
+      </div>
+
+      <div id="exercise-cards-container"></div>
+
+      <!-- 최하단 고정: n분 n초 다이얼 휴식 타이머 + 운동 종목 추가 버튼 -->
+      <div class="fixed-bottom-cta">
+        <div class="rest-dial-dock">
+          <div id="rest-dial-idle" class="rest-dial-idle">
+            <div class="rest-dial-label-col">
+              <span class="rest-dial-title">휴식 타이머</span>
+            </div>
+            <div class="dial-wheels-group">
+              <div class="dial-highlight-bar"></div>
+              <div class="dial-wheel-wrap">
+                <div id="dial-wheel-min" class="dial-wheel" aria-label="분 선택"></div>
+                <span class="dial-unit-text">분</span>
+              </div>
+              <div class="dial-wheel-wrap">
+                <div id="dial-wheel-sec" class="dial-wheel" aria-label="초 선택"></div>
+                <span class="dial-unit-text">초</span>
+              </div>
+            </div>
+            <button type="button" id="btn-dial-start" class="dial-start-btn">시작</button>
+          </div>
+
+          <div id="rest-dial-running" class="rest-dial-running">
+            <div class="rest-running-left">
+              <span class="rest-running-tag">휴식 중</span>
+              <span id="rest-timer-clock" class="rest-running-clock">01:30</span>
+            </div>
+            <div class="rest-running-btns">
+              <button type="button" id="btn-rest-plus" class="rest-ctrl-btn">+15초</button>
+              <button type="button" id="btn-rest-stop" class="rest-ctrl-btn stop">정지</button>
+            </div>
+          </div>
+        </div>
+
+        <button type="button" id="btn-bottom-add" class="btn-primary-large">+ 운동 종목 추가</button>
+      </div>
+    </section>
+
+    <!-- 4. 통계 화면 -->
+    <section id="view-stats" class="view">
+      <header class="top-bar">
+        <button type="button" id="btn-stats-back" class="icon-back-btn" aria-label="뒤로 가기">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="15 18 9 12 15 6"></polyline>
+          </svg>
+        </button>
+        <h1 class="page-title" style="font-size: 22px;">운동 통계</h1>
+        <div style="width: 32px;"></div>
+      </header>
+
+      <div class="stats-grid">
+        <div class="stat-box">
+          <div class="stat-label">이번 달 운동 일수</div>
+          <div class="stat-value"><span id="stat-month-days">0</span><span class="stat-unit">일</span></div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-label">누적 총 운동 시간</div>
+          <div class="stat-value"><span id="stat-total-time">0</span><span class="stat-unit" id="stat-total-time-unit">분</span></div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-label">누적 총 볼륨</div>
+          <div class="stat-value"><span id="stat-total-volume">0</span><span class="stat-unit">kg</span></div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-label">1회 평균 운동 시간</div>
+          <div class="stat-value"><span id="stat-avg-time">0</span><span class="stat-unit">분</span></div>
+        </div>
+      </div>
+
+      <!-- 폴더 연동 부위별 방사형 그래프 카드 -->
+      <div class="card">
+        <div class="summary-header">
+          <span class="summary-date">부위별 운동 밸런스</span>
+          <span id="radar-folder-count-meta" class="summary-meta">폴더 연동</span>
+        </div>
+        <div class="radar-controls">
+          <div id="radar-period-tabs" class="radar-segment-row"></div>
+          <div id="radar-metric-tabs" class="radar-segment-row"></div>
+        </div>
+        <div id="radar-chart-body"></div>
+      </div>
+
+      <div class="card">
+        <div class="summary-header">
+          <span class="summary-date">최근 6주 주간 운동 횟수</span>
+          <span class="summary-meta">단위: 일</span>
+        </div>
+        <div id="weekly-bar-chart" class="bar-chart"></div>
+      </div>
+
+      <div class="card">
+        <div class="summary-header">
+          <span class="summary-date">종목별 최고 중량</span>
+          <span class="summary-meta">저장 기록 기준</span>
+        </div>
+        <div id="pr-list-container"></div>
+      </div>
+    </section>
+
+    <!-- 5. 설정 화면 -->
+    <section id="view-settings" class="view">
+      <header class="top-bar">
+        <button type="button" id="btn-settings-back" class="icon-back-btn" aria-label="뒤로 가기">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="15 18 9 12 15 6"></polyline>
+          </svg>
+        </button>
+        <h1 class="page-title" style="font-size: 22px;">설정</h1>
+        <span id="settings-theme-badge" class="pill-badge">모노크롬</span>
+      </header>
+
+      <!-- 테마 색상 설정 -->
+      <div class="card">
+        <h2 class="settings-section-title">테마 색상</h2>
+        <p class="settings-section-desc">앱 전체 배경과 포인트 컬러를 변경해요</p>
+        <div id="theme-options-grid" class="theme-grid"></div>
+      </div>
+
+      <!-- 기본 운동 프리셋 -->
+      <div class="card">
+        <h2 class="settings-section-title">기본 세트 · 무게 설정</h2>
+        <p class="settings-section-desc">새 종목 추가 시 자동으로 입력되는 기본값이에요</p>
+
+        <div class="setting-row">
+          <div>
+            <div class="setting-row-label">기본 세트 수</div>
+            <div class="setting-row-sub">종목 추가 시 생성되는 세트 개수</div>
+          </div>
+          <div class="stepper-control">
+            <button type="button" class="stepper-btn" data-setting-step="defaultSets" data-delta="-1">−</button>
+            <span id="val-defaultSets" class="stepper-val">3세트</span>
+            <button type="button" class="stepper-btn" data-setting-step="defaultSets" data-delta="1">+</button>
+          </div>
+        </div>
+
+        <div class="setting-row">
+          <div>
+            <div class="setting-row-label">기본 시작 무게</div>
+            <div class="setting-row-sub">초기 무게값 (kg)</div>
+          </div>
+          <div class="stepper-control">
+            <button type="button" class="stepper-btn" data-setting-step="defaultWeight" data-delta="-5">−</button>
+            <span id="val-defaultWeight" class="stepper-val">20kg</span>
+            <button type="button" class="stepper-btn" data-setting-step="defaultWeight" data-delta="5">+</button>
+          </div>
+        </div>
+
+        <div class="setting-row">
+          <div>
+            <div class="setting-row-label">기본 목표 횟수</div>
+            <div class="setting-row-sub">세트당 초기 횟수 (회)</div>
+          </div>
+          <div class="stepper-control">
+            <button type="button" class="stepper-btn" data-setting-step="defaultReps" data-delta="-1">−</button>
+            <span id="val-defaultReps" class="stepper-val">12회</span>
+            <button type="button" class="stepper-btn" data-setting-step="defaultReps" data-delta="1">+</button>
+          </div>
+        </div>
+
+        <div class="setting-row" style="flex-direction: column; align-items: stretch;">
+          <div>
+            <div class="setting-row-label">무게 증감 단위</div>
+            <div class="setting-row-sub">원판 규격에 맞춰 입력 단위를 설정해요</div>
+          </div>
+          <div id="weight-step-segments" class="segment-group"></div>
+        </div>
+      </div>
+
+      <!-- 세트 간 휴식 타이머 -->
+      <div class="card">
+        <h2 class="settings-section-title">세트 간 자동 휴식 타이머</h2>
+        <p class="settings-section-desc">세트를 완료(✓) 체크하면 휴식 카운트다운이 자동 시작돼요</p>
+
+        <div id="rest-time-segments" class="segment-group five-cols" style="margin-top: 0; margin-bottom: 12px;"></div>
+
+        <div class="setting-row" style="padding-bottom: 0;">
+          <div style="flex: 1; min-width: 0;">
+            <div class="setting-row-label">휴식 종료 알림음</div>
+            <div class="setting-row-sub">무음 모드에서도 미디어 음량으로 차임벨이 울려요</div>
+          </div>
+          <div style="display: flex; align-items: center; gap: 8px; flex-shrink: 0;">
+            <button type="button" id="btn-test-rest-sound" class="test-sound-btn">테스트</button>
+            <button type="button" id="toggle-rest-sound" class="toggle-switch on" aria-label="휴식 종료 알림 전환">
+              <span class="toggle-knob"></span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 데이터 백업 및 관리 -->
+      <div class="card">
+        <h2 class="settings-section-title">데이터 백업 및 관리</h2>
+        <p class="settings-section-desc">모든 기록과 루틴은 기기 내부에만 안전하게 저장돼요</p>
+
+        <div class="data-btn-grid">
+          <button type="button" id="btn-export-copy" class="data-action-btn">백업 코드 복사</button>
+          <button type="button" id="btn-export-file" class="data-action-btn">파일로 저장</button>
+        </div>
+        <button type="button" id="btn-import-file" class="data-action-btn full">백업 파일 불러오기</button>
+        <input type="file" id="import-file-input" accept=".json,application/json" style="display: none;" />
+        <button type="button" id="btn-reset-all" class="data-action-btn danger">전체 데이터 초기화</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- 루틴 불러오기 바텀 시트 -->
+  <div id="load-routine-sheet" class="sheet-backdrop">
+    <div class="bottom-sheet">
+      <div class="sheet-handle"></div>
+      <h3 class="sheet-title">어떤 루틴을 불러올까요?</h3>
+      <div id="routine-load-list" class="routine-load-list"></div>
+    </div>
+  </div>
+
+  <!-- 운동 종목 추가 바텀 시트 (폴더 기능 + 꾹 눌러 수정/삭제) -->
+  <div id="add-exercise-sheet" class="sheet-backdrop">
+    <div class="bottom-sheet">
+      <div class="sheet-handle"></div>
+      <h3 class="sheet-title">어떤 운동을 추가할까요?</h3>
+      <input type="text" id="new-exercise-input" class="sheet-input" placeholder="운동 종목 이름 입력" autocomplete="off" />
+      <p id="save-target-hint" class="save-target-hint">추가 시 내 종목 목록에 자동 저장돼요</p>
+
+      <div class="folder-header-row">
+        <span class="folder-section-label">내 종목 폴더</span>
+        <button type="button" id="btn-toggle-folder-form" class="add-folder-toggle-btn">+ 폴더 만들기</button>
+      </div>
+
+      <div id="folder-create-box" class="folder-create-box">
+        <input type="text" id="new-folder-input" class="folder-name-input" placeholder="새 폴더 이름 (예: 등, 가슴, 하체)" autocomplete="off" />
+        <button type="button" id="btn-create-folder" class="folder-create-submit">생성</button>
+      </div>
+
+      <div id="folder-tabs" class="folder-tabs"></div>
+
+      <div class="saved-items-box">
+        <div id="saved-items-guide" class="saved-items-guide" style="display: none;">종목 버튼을 길게 누르면 수정 · 삭제할 수 있어요</div>
+        <div class="preset-chips" id="preset-chips"></div>
+      </div>
+
+      <button type="button" id="btn-confirm-add-exercise" class="btn-primary-large">추가하기</button>
+    </div>
+  </div>
+
+  <!-- 저장된 운동 꾹 누르기 액션 / 수정 시트 -->
+  <div id="chip-action-sheet" class="sheet-backdrop">
+    <div class="bottom-sheet">
+      <div class="sheet-handle"></div>
+      <div class="chip-action-header">
+        <h3 id="chip-action-title" class="chip-action-title">운동 종목</h3>
+        <span id="chip-action-folder-badge" class="pill-badge" style="font-size: 12px; padding: 5px 10px;">폴더 미지정</span>
+      </div>
+
+      <div id="chip-action-menu" class="chip-action-buttons">
+        <button type="button" id="btn-chip-edit" class="chip-action-btn">수정</button>
+        <button type="button" id="btn-chip-delete" class="chip-action-btn danger">삭제</button>
+        <button type="button" id="btn-chip-cancel" class="chip-action-btn cancel">취소</button>
+      </div>
+
+      <div id="chip-edit-form" class="chip-edit-form">
+        <label class="chip-edit-label" for="edit-chip-name-input">종목 이름</label>
+        <input type="text" id="edit-chip-name-input" class="sheet-input" placeholder="운동 종목 이름" autocomplete="off" style="margin-bottom: 14px;" />
+        <span class="chip-edit-label">폴더 지정</span>
+        <div id="edit-folder-list" class="edit-folder-list"></div>
+        <div class="chip-edit-actions">
+          <button type="button" id="btn-edit-chip-cancel" class="btn-secondary-large" style="height: 50px;">취소</button>
+          <button type="button" id="btn-edit-chip-save" class="btn-primary-large" style="height: 50px; font-size: 16px;">저장</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const STORAGE_KEY = 'minimal_workout_logs_v2';
+      const LIBRARY_KEY = 'minimal_workout_library_v1';
+      const ROUTINE_KEY = 'minimal_workout_routines_v1';
+      const SETTINGS_KEY = 'minimal_workout_settings_v1';
+
+      // 백그라운드/화면 꺼짐 대응 타임스탬프 저장 키
+      const WORKOUT_TIMER_KEY = 'minimal_workout_total_timer_v1';
+      const REST_TIMER_KEY = 'minimal_workout_rest_timer_v1';
+      const REST_DIAL_PREF_KEY = 'minimal_workout_rest_dial_pref_v1';
+      const WORKOUT_DRAFT_KEY = 'minimal_workout_active_draft_v1';
+
+      const ROUTINE_SPLITS = ['가슴', '등', '어깨', '하체', '팔'];
+
+      const THEMES = [
+        { id: 'mono', name: '모노크롬', sub: '검정 · 화이트', color: '#111111' },
+        { id: 'dark', name: '다크 모드', sub: '딥 블랙 · 다크', color: '#1C1D20', border: '#4B5563' },
+        { id: 'blue', name: '토스 블루', sub: '블루 포인트', color: '#3182F6' },
+        { id: 'red', name: '크림슨 레드', sub: '레드 포인트', color: '#F04452' },
+        { id: 'brown', name: '에스프레소', sub: '브라운 포인트', color: '#7C5841' }
+      ];
+
+      const DEFAULT_SETTINGS = {
+        theme: 'mono',
+        defaultSets: 3,
+        defaultWeight: 20,
+        defaultReps: 12,
+        weightStep: 2.5,
+        restSeconds: 0,
+        soundEnabled: true
+      };
+
+      function loadSettings() {
+        const raw = localStorage.getItem(SETTINGS_KEY);
+        if (raw) {
+          try {
+            const parsed = JSON.parse(raw);
+            return Object.assign({}, DEFAULT_SETTINGS, parsed);
+          } catch (e) {}
+        }
+        localStorage.setItem(SETTINGS_KEY, JSON.stringify(DEFAULT_SETTINGS));
+        return Object.assign({}, DEFAULT_SETTINGS);
+      }
+
+      function saveSettings(s) {
+        localStorage.setItem(SETTINGS_KEY, JSON.stringify(s));
+      }
+
+      let settings = loadSettings();
+
+      function applyTheme(themeId) {
+        const themeObj = THEMES.find(t => t.id === themeId) || THEMES[0];
+        document.documentElement.setAttribute('data-theme', themeObj.id);
+        const metaTheme = document.getElementById('meta-theme-color');
+        if (metaTheme) {
+          metaTheme.setAttribute('content', themeObj.id === 'dark' ? '#111113' : '#FFFFFF');
+        }
+      }
+
+      applyTheme(settings.theme);
+
+      // 날짜 및 시간 포맷 유틸리티
+      function toDateKey(date) {
+        const y = date.getFullYear();
+        const m = String(date.getMonth() + 1).padStart(2, '0');
+        const d = String(date.getDate()).padStart(2, '0');
+        return `${y}-${m}-${d}`;
+      }
+
+      function parseDateKey(key) {
+        const [y, m, d] = key.split('-').map(Number);
+        return new Date(y, m - 1, d);
+      }
+
+      function formatSeconds(sec) {
+        const total = Math.max(0, Math.floor(Number(sec) || 0));
+        const h = Math.floor(total / 3600);
+        const m = String(Math.floor((total % 3600) / 60)).padStart(2, '0');
+        const s = String(total % 60).padStart(2, '0');
+        return h > 0 ? `${h}:${m}:${s}` : `${m}:${s}`;
+      }
+
+      function formatDurationKorean(sec) {
+        const total = Math.max(0, Math.floor(Number(sec) || 0));
+        if (total === 0) return '0분';
+        const h = Math.floor(total / 3600);
+        const m = Math.floor((total % 3600) / 60);
+        const s = total % 60;
+        if (h > 0) {
+          return m > 0 ? `${h}시간 ${m}분` : `${h}시간`;
+        }
+        if (m > 0) {
+          return s > 0 ? `${m}분 ${s}초` : `${m}분`;
+        }
+        return `${s}초`;
+      }
+
+      // 라이브러리 / 루틴 / 로그 로드·저장
+      function loadLibrary() {
+        const raw = localStorage.getItem(LIBRARY_KEY);
+        if (raw) {
+          try {
+            const parsed = JSON.parse(raw);
+            if (parsed && Array.isArray(parsed.folders) && Array.isArray(parsed.items)) {
+              return parsed;
+            }
+          } catch (e) {}
+        }
+        const initial = { folders: [], items: [] };
+        localStorage.setItem(LIBRARY_KEY, JSON.stringify(initial));
+        return initial;
+      }
+
+      function saveLibrary(lib) {
+        localStorage.setItem(LIBRARY_KEY, JSON.stringify(lib));
+      }
+
+      function loadRoutines() {
+        const base = { '가슴': [], '등': [], '어깨': [], '하체': [], '팔': [] };
+        const raw = localStorage.getItem(ROUTINE_KEY);
+        if (raw) {
+          try {
+            const parsed = JSON.parse(raw);
+            if (parsed && typeof parsed === 'object') {
+              let migrated = false;
+              ROUTINE_SPLITS.forEach(split => {
+                if (Array.isArray(parsed[split])) {
+                  base[split] = parsed[split].map(item => {
+                    if (Array.isArray(item.sets) && item.sets.length > 0) {
+                      return {
+                        id: item.id || ('rt-' + Date.now() + '-' + Math.random().toString(36).slice(2, 6)),
+                        name: item.name,
+                        memo: item.memo || '',
+                        sets: item.sets
+                      };
+                    }
+                    migrated = true;
+                    const count = Math.max(1, Number(item.defaultSets) || settings.defaultSets);
+                    const w = Number(item.defaultWeight) ?? settings.defaultWeight;
+                    const r = Number(item.defaultReps) || settings.defaultReps;
+                    return {
+                      id: item.id || ('rt-' + Date.now() + '-' + Math.random().toString(36).slice(2, 6)),
+                      name: item.name,
+                      memo: item.memo || '',
+                      sets: Array.from({ length: count }, () => ({ weight: w, reps: r }))
+                    };
+                  });
+                }
+              });
+              if (migrated) saveRoutines(base);
+              return base;
+            }
+          } catch (e) {}
+        }
+        localStorage.setItem(ROUTINE_KEY, JSON.stringify(base));
+        return base;
+      }
+
+      function saveRoutines(data) {
+        localStorage.setItem(ROUTINE_KEY, JSON.stringify(data));
+      }
+
+      function loadLogs() {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) {
+          try {
+            return JSON.parse(raw);
+          } catch (e) {
+            return {};
+          }
+        }
+        return {};
+      }
+
+      function saveLogs(logsData) {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(logsData));
+      }
+
+      // 상태 관리
+      const today = new Date();
+      let logs = loadLogs();
+      let library = loadLibrary();
+      let routines = loadRoutines();
+      let activeSplit = '가슴';
+      let activeFolderId = 'ALL';
+      let viewYear = today.getFullYear();
+      let viewMonth = today.getMonth();
+      let selectedDateKey = toDateKey(today);
+
+      let activeExercises = [];
+
+      // 방사형 그래프 상태
+      let radarPeriod = 'all'; // 'month' | '30d' | 'all'
+      let radarMetric = 'sets'; // 'sets' | 'volume' | 'days'
+
+      // =========================================================================
+      // 1. 화면 꺼짐 방지 (Wake Lock API) 관리
+      // =========================================================================
+      let wakeLockSentinel = null;
+
+      function isAnyTimerRunning() {
+        const wt = getStoredWorkoutTimer();
+        const rtEnd = getStoredRestEndTime();
+        return Boolean((wt && wt.isRunning && wt.startTimestamp) || (rtEnd && rtEnd > Date.now()));
+      }
+
+      async function requestWakeLock() {
+        if (!('wakeLock' in navigator)) return;
+        if (document.visibilityState !== 'visible') return;
+        if (!isAnyTimerRunning()) return;
+        if (wakeLockSentinel) return;
+
+        try {
+          wakeLockSentinel = await navigator.wakeLock.request('screen');
+          wakeLockSentinel.addEventListener('release', () => {
+            wakeLockSentinel = null;
+          });
+        } catch (e) {
+          wakeLockSentinel = null;
+        }
+      }
+
+      async function releaseWakeLock() {
+        if (wakeLockSentinel) {
+          try {
+            await wakeLockSentinel.release();
+          } catch (e) {}
+          wakeLockSentinel = null;
+        }
+      }
+
+      function updateWakeLockState() {
+        if (isAnyTimerRunning() && document.visibilityState === 'visible') {
+          requestWakeLock();
+        } else {
+          releaseWakeLock();
+        }
+      }
+
+      // =========================================================================
+      // 2. 알림음 엔진 (iOS 무음 모드 우회용 내장 WAV 오디오 + WebAudio 폴백)
+      // =========================================================================
+      let alarmAudioEl = null;
+      let alarmAudioUnlocked = false;
+      let isAlarmPlaying = false;
+      let sharedAudioCtx = null;
+
+      function createChimeWavUrl() {
+        const sampleRate = 44100;
+        const duration = 0.65;
+        const numSamples = Math.floor(sampleRate * duration);
+        const dataSize = numSamples * 2;
+        const buffer = new ArrayBuffer(44 + dataSize);
+        const view = new DataView(buffer);
+
+        function writeStr(offset, str) {
+          for (let i = 0; i < str.length; i++) {
+            view.setUint8(offset + i, str.charCodeAt(i));
+          }
+        }
+
+        writeStr(0, 'RIFF');
+        view.setUint32(4, 36 + dataSize, true);
+        writeStr(8, 'WAVE');
+        writeStr(12, 'fmt ');
+        view.setUint32(16, 16, true);
+        view.setUint16(20, 1, true);
+        view.setUint16(22, 1, true);
+        view.setUint32(24, sampleRate, true);
+        view.setUint32(28, sampleRate * 2, true);
+        view.setUint16(32, 2, true);
+        view.setUint16(34, 16, true);
+        writeStr(36, 'data');
+        view.setUint32(40, dataSize, true);
+
+        for (let i = 0; i < numSamples; i++) {
+          const t = i / sampleRate;
+          let sample = 0;
+          if (t < 0.22) {
+            const env = Math.min(1, t / 0.005) * Math.exp(-t * 10);
+            sample = (Math.sin(2 * Math.PI * 880 * t) + 0.2 * Math.sin(2 * Math.PI * 1760 * t)) * env;
+          } else {
+            const t2 = t - 0.22;
+            const env = Math.min(1, t2 / 0.005) * Math.exp(-t2 * 7);
+            sample = (Math.sin(2 * Math.PI * 1174.66 * t2) + 0.2 * Math.sin(2 * Math.PI * 2349.32 * t2)) * env;
+          }
+          const clamped = Math.max(-1, Math.min(1, sample * 0.45));
+          view.setInt16(44 + i * 2, clamped * 32767, true);
+        }
+
+        const blob = new Blob([buffer], { type: 'audio/wav' });
+        return URL.createObjectURL(blob);
+      }
+
+      function initAlarmAudio() {
+        if (alarmAudioEl) return;
+        try {
+          const url = createChimeWavUrl();
+          alarmAudioEl = new Audio(url);
+          alarmAudioEl.preload = 'auto';
+          alarmAudioEl.playsInline = true;
+          alarmAudioEl.addEventListener('ended', () => {
+            isAlarmPlaying = false;
+          });
+        } catch (e) {}
+      }
+
+      initAlarmAudio();
+
+      function unlockAudioContext() {
+        initAlarmAudio();
+        if (alarmAudioEl && !alarmAudioUnlocked && !isAlarmPlaying) {
+          try {
+            alarmAudioEl.muted = true;
+            const p = alarmAudioEl.play();
+            if (p && typeof p.then === 'function') {
+              p.then(() => {
+                if (!isAlarmPlaying) {
+                  alarmAudioEl.pause();
+                  alarmAudioEl.currentTime = 0;
+                }
+                alarmAudioEl.muted = false;
+                alarmAudioUnlocked = true;
+              }).catch(() => {
+                alarmAudioEl.muted = false;
+              });
+            }
+          } catch (e) {
+            alarmAudioEl.muted = false;
+          }
+        }
+
+        try {
+          const AudioCtx = window.AudioContext || window.webkitAudioContext;
+          if (!AudioCtx) return;
+          if (!sharedAudioCtx) {
+            sharedAudioCtx = new AudioCtx();
+          }
+          if (sharedAudioCtx.state !== 'running') {
+            sharedAudioCtx.resume();
+          }
+        } catch (e) {}
+      }
+
+      document.addEventListener('touchstart', unlockAudioContext, { passive: true });
+      document.addEventListener('click', unlockAudioContext, { passive: true });
+
+      function playFallbackWebAudio() {
+        try {
+          const AudioCtx = window.AudioContext || window.webkitAudioContext;
+          if (!AudioCtx) return;
+          if (!sharedAudioCtx) sharedAudioCtx = new AudioCtx();
+
+          const runOsc = () => {
+            const now = sharedAudioCtx.currentTime;
+            const osc1 = sharedAudioCtx.createOscillator();
+            const gain1 = sharedAudioCtx.createGain();
+            osc1.type = 'sine';
+            osc1.frequency.setValueAtTime(880, now);
+            gain1.gain.setValueAtTime(0.15, now);
+            gain1.gain.exponentialRampToValueAtTime(0.001, now + 0.25);
+            osc1.connect(gain1);
+            gain1.connect(sharedAudioCtx.destination);
+            osc1.start(now);
+            osc1.stop(now + 0.26);
+
+            const osc2 = sharedAudioCtx.createOscillator();
+            const gain2 = sharedAudioCtx.createGain();
+            osc2.type = 'sine';
+            osc2.frequency.setValueAtTime(1174.66, now + 0.22);
+            gain2.gain.setValueAtTime(0.16, now + 0.22);
+            gain2.gain.exponentialRampToValueAtTime(0.001, now + 0.6);
+            osc2.connect(gain2);
+            gain2.connect(sharedAudioCtx.destination);
+            osc2.start(now + 0.22);
+            osc2.stop(now + 0.62);
+          };
+
+          if (sharedAudioCtx.state !== 'running') {
+            sharedAudioCtx.resume().then(runOsc).catch(() => {});
+          } else {
+            runOsc();
+          }
+        } catch (e) {}
+      }
+
+      function playRestDoneAlert(forceTest = false) {
+        if (!forceTest && !settings.soundEnabled) return;
+        try {
+          if (navigator.vibrate) navigator.vibrate([200, 90, 200]);
+        } catch (e) {}
+
+        initAlarmAudio();
+        if (alarmAudioEl) {
+          try {
+            isAlarmPlaying = true;
+            alarmAudioEl.muted = false;
+            alarmAudioEl.volume = 1.0;
+            alarmAudioEl.currentTime = 0;
+            const playPromise = alarmAudioEl.play();
+            if (playPromise && typeof playPromise.catch === 'function') {
+              playPromise.catch(() => {
+                isAlarmPlaying = false;
+                playFallbackWebAudio();
+              });
+            }
+            return;
+          } catch (e) {
+            isAlarmPlaying = false;
+          }
+        }
+        playFallbackWebAudio();
+      }
+
+      // =========================================================================
+      // 3. 총 운동 시간 타이머 (타임스탬프 + localStorage 영구 저장)
+      // =========================================================================
+      let workoutTimerState = null;
+      let workoutTickInterval = null;
+
+      function getStoredWorkoutTimer() {
+        if (workoutTimerState) return workoutTimerState;
+        const raw = localStorage.getItem(WORKOUT_TIMER_KEY);
+        if (raw) {
+          try {
+            workoutTimerState = JSON.parse(raw);
+            return workoutTimerState;
+          } catch (e) {}
+        }
+        return null;
+      }
+
+      function persistWorkoutTimer(state) {
+        workoutTimerState = state;
+        if (state) {
+          localStorage.setItem(WORKOUT_TIMER_KEY, JSON.stringify(state));
+        } else {
+          localStorage.removeItem(WORKOUT_TIMER_KEY);
+        }
+      }
+
+      function clearWorkoutTimerStorage() {
+        if (workoutTickInterval) {
+          clearInterval(workoutTickInterval);
+          workoutTickInterval = null;
+        }
+        workoutTimerState = null;
+        localStorage.removeItem(WORKOUT_TIMER_KEY);
+        localStorage.removeItem(WORKOUT_DRAFT_KEY);
+        updateWakeLockState();
+      }
+
+      function getCurrentTotalWorkoutSeconds() {
+        const st = getStoredWorkoutTimer();
+        if (!st) return 0;
+        const base = Number(st.baseSeconds) || 0;
+        if (st.isRunning && st.startTimestamp) {
+          const delta = Math.max(0, Math.floor((Date.now() - st.startTimestamp) / 1000));
+          return base + delta;
+        }
+        return base;
+      }
+
+      function startWorkoutTimer(dateKey, initialBaseSeconds = 0) {
+        const state = {
+          dateKey,
+          baseSeconds: Math.max(0, Math.floor(Number(initialBaseSeconds) || 0)),
+          startTimestamp: Date.now(),
+          isRunning: true
+        };
+        persistWorkoutTimer(state);
+        ensureWorkoutTickLoop();
+        updateTotalWorkoutTimeDisplay();
+        updateWakeLockState();
+      }
+
+      function pauseWorkoutTimer() {
+        const st = getStoredWorkoutTimer();
+        if (!st || !st.isRunning) return;
+        const currentTotal = getCurrentTotalWorkoutSeconds();
+        persistWorkoutTimer({
+          dateKey: st.dateKey,
+          baseSeconds: currentTotal,
+          startTimestamp: null,
+          isRunning: false
+        });
+        if (workoutTickInterval) {
+          clearInterval(workoutTickInterval);
+          workoutTickInterval = null;
+        }
+        updateTotalWorkoutTimeDisplay();
+        updateWakeLockState();
+      }
+
+      function resumeWorkoutTimer() {
+        const st = getStoredWorkoutTimer();
+        if (!st) {
+          startWorkoutTimer(selectedDateKey, 0);
+          return;
+        }
+        if (st.isRunning) return;
+        persistWorkoutTimer({
+          dateKey: st.dateKey,
+          baseSeconds: Number(st.baseSeconds) || 0,
+          startTimestamp: Date.now(),
+          isRunning: true
+        });
+        ensureWorkoutTickLoop();
+        updateTotalWorkoutTimeDisplay();
+        updateWakeLockState();
+      }
+
+      function resetWorkoutTimer() {
+        clearWorkoutTimerStorage();
+        updateTotalWorkoutTimeDisplay();
+        showToast('총 운동 시간이 초기화됐어요');
+      }
+
+      function ensureWorkoutTickLoop() {
+        if (workoutTickInterval) clearInterval(workoutTickInterval);
+        const st = getStoredWorkoutTimer();
+        if (!st || !st.isRunning) return;
+        workoutTickInterval = setInterval(() => {
+          updateTotalWorkoutTimeDisplay();
+        }, 500);
+      }
+
+      function updateTotalWorkoutTimeDisplay() {
+        const badge = document.getElementById('workout-total-time-badge');
+        const textEl = document.getElementById('workout-total-time-text');
+        const iconEl = document.getElementById('workout-timer-icon');
+        if (!badge || !textEl || !iconEl) return;
+
+        const st = getStoredWorkoutTimer();
+        const totalSec = getCurrentTotalWorkoutSeconds();
+        textEl.textContent = `총 ${formatSeconds(totalSec)}`;
+
+        if (st && st.isRunning) {
+          badge.classList.remove('paused');
+          iconEl.textContent = '⏸';
+        } else {
+          badge.classList.add('paused');
+          iconEl.textContent = '▶';
+        }
+      }
+
+      function saveWorkoutDraft() {
+        const st = getStoredWorkoutTimer();
+        if (!st) return;
+        localStorage.setItem(WORKOUT_DRAFT_KEY, JSON.stringify({
+          dateKey: selectedDateKey,
+          exercises: activeExercises
+        }));
+      }
+
+      // =========================================================================
+      // 4. 휴식 타이머 + n분 n초 다이얼 (타임스탬프 + localStorage 영구 저장)
+      // =========================================================================
+      let restEndTimestamp = null;
+      let restTickInterval = null;
+      let dialMin = 1;
+      let dialSec = 30;
+      const DIAL_ITEM_HEIGHT = 26;
+
+      function loadDialPref() {
+        const raw = localStorage.getItem(REST_DIAL_PREF_KEY);
+        if (raw) {
+          try {
+            const p = JSON.parse(raw);
+            if (typeof p.min === 'number' && typeof p.sec === 'number') {
+              dialMin = Math.min(59, Math.max(0, p.min));
+              dialSec = Math.min(59, Math.max(0, p.sec));
+            }
+          } catch (e) {}
+        }
+      }
+
+      function saveDialPref() {
+        localStorage.setItem(REST_DIAL_PREF_KEY, JSON.stringify({ min: dialMin, sec: dialSec }));
+      }
+
+      loadDialPref();
+
+      function getStoredRestEndTime() {
+        if (restEndTimestamp && restEndTimestamp > 0) return restEndTimestamp;
+        const raw = localStorage.getItem(REST_TIMER_KEY);
+        if (raw) {
+          const val = Number(raw);
+          if (!Number.isNaN(val) && val > 0) {
+            restEndTimestamp = val;
+            return val;
+          }
+        }
+        return null;
+      }
+
+      function persistRestEndTime(endTs) {
+        restEndTimestamp = endTs;
+        if (endTs && endTs > 0) {
+          localStorage.setItem(REST_TIMER_KEY, String(endTs));
+        } else {
+          localStorage.removeItem(REST_TIMER_KEY);
+        }
+      }
+
+      function stopRestTimer(silent = false) {
+        if (restTickInterval) {
+          clearInterval(restTickInterval);
+          restTickInterval = null;
+        }
+        persistRestEndTime(null);
+        renderRestTimerUI();
+        updateWakeLockState();
+        if (!silent) {
+          syncDialScrollPositions();
+        }
+      }
+
+      function completeRestTimer() {
+        if (restTickInterval) {
+          clearInterval(restTickInterval);
+          restTickInterval = null;
+        }
+        persistRestEndTime(null);
+        renderRestTimerUI();
+        updateWakeLockState();
+        syncDialScrollPositions();
+        playRestDoneAlert(false);
+        showToast('휴식 시간이 종료됐어요! 다음 세트를 시작하세요');
+      }
+
+      function startRestTimer(seconds) {
+        const totalSec = Math.max(1, Math.floor(Number(seconds) || 0));
+        const endTs = Date.now() + totalSec * 1000;
+        persistRestEndTime(endTs);
+        renderRestTimerUI();
+        ensureRestTickLoop();
+        updateWakeLockState();
+      }
+
+      function ensureRestTickLoop() {
+        if (restTickInterval) clearInterval(restTickInterval);
+        const endTs = getStoredRestEndTime();
+        if (!endTs) return;
+
+        restTickInterval = setInterval(() => {
+          const currentEnd = getStoredRestEndTime();
+          if (!currentEnd) {
+            stopRestTimer();
+            return;
+          }
+          const remainingMs = currentEnd - Date.now();
+          if (remainingMs <= 0) {
+            completeRestTimer();
+            return;
+          }
+          const clockEl = document.getElementById('rest-timer-clock');
+          if (clockEl) {
+            clockEl.textContent = formatSeconds(Math.ceil(remainingMs / 1000));
+          }
+        }, 250);
+      }
+
+      function renderRestTimerUI() {
+        const idleBox = document.getElementById('rest-dial-idle');
+        const runningBox = document.getElementById('rest-dial-running');
+        const clockEl = document.getElementById('rest-timer-clock');
+        if (!idleBox || !runningBox || !clockEl) return;
+
+        const endTs = getStoredRestEndTime();
+        if (endTs && endTs > Date.now()) {
+          const remainingSec = Math.ceil((endTs - Date.now()) / 1000);
+          clockEl.textContent = formatSeconds(remainingSec);
+          idleBox.classList.add('hidden');
+          runningBox.classList.add('active');
+        } else {
+          idleBox.classList.remove('hidden');
+          runningBox.classList.remove('active');
+        }
+      }
+
+      function initDialWheels() {
+        const minWheel = document.getElementById('dial-wheel-min');
+        const secWheel = document.getElementById('dial-wheel-sec');
+
+        function buildWheel(wheelEl, maxVal, getVal, setVal) {
+          wheelEl.innerHTML = '';
+          const topSpacer = document.createElement('div');
+          topSpacer.className = 'dial-spacer';
+          wheelEl.appendChild(topSpacer);
+
+          for (let i = 0; i <= maxVal; i++) {
+            const item = document.createElement('div');
+            item.className = 'dial-item';
+            item.dataset.val = String(i);
+            item.textContent = String(i).padStart(2, '0');
+            item.addEventListener('click', () => {
+              wheelEl.scrollTo({ top: i * DIAL_ITEM_HEIGHT, behavior: 'smooth' });
+            });
+            wheelEl.appendChild(item);
+          }
+
+          const bottomSpacer = document.createElement('div');
+          bottomSpacer.className = 'dial-spacer';
+          wheelEl.appendChild(bottomSpacer);
+
+          let scrollRaf = null;
+          wheelEl.addEventListener('scroll', () => {
+            if (scrollRaf) cancelAnimationFrame(scrollRaf);
+            scrollRaf = requestAnimationFrame(() => {
+              const idx = Math.min(maxVal, Math.max(0, Math.round(wheelEl.scrollTop / DIAL_ITEM_HEIGHT)));
+              if (getVal() !== idx) {
+                setVal(idx);
+                saveDialPref();
+              }
+              updateWheelHighlight(wheelEl, idx);
+            });
+          }, { passive: true });
+        }
+
+        buildWheel(minWheel, 59, () => dialMin, (v) => { dialMin = v; });
+        buildWheel(secWheel, 59, () => dialSec, (v) => { dialSec = v; });
+        syncDialScrollPositions();
+      }
+
+      function updateWheelHighlight(wheelEl, activeIdx) {
+        const items = wheelEl.querySelectorAll('.dial-item');
+        items.forEach((el, idx) => {
+          el.classList.toggle('active', idx === activeIdx);
+        });
+      }
+
+      function syncDialScrollPositions() {
+        const minWheel = document.getElementById('dial-wheel-min');
+        const secWheel = document.getElementById('dial-wheel-sec');
+        if (!minWheel || !secWheel) return;
+        minWheel.scrollTop = dialMin * DIAL_ITEM_HEIGHT;
+        secWheel.scrollTop = dialSec * DIAL_ITEM_HEIGHT;
+        updateWheelHighlight(minWheel, dialMin);
+        updateWheelHighlight(secWheel, dialSec);
+      }
+
+      document.getElementById('btn-dial-start').addEventListener('click', () => {
+        unlockAudioContext();
+        const totalSec = dialMin * 60 + dialSec;
+        if (totalSec <= 0) {
+          showToast('다이얼에서 휴식 시간을 1초 이상 설정해 주세요');
+          return;
+        }
+        startRestTimer(totalSec);
+      });
+
+      document.getElementById('btn-rest-plus').addEventListener('click', () => {
+        unlockAudioContext();
+        const currentEnd = getStoredRestEndTime();
+        if (currentEnd && currentEnd > Date.now()) {
+          const newEnd = currentEnd + 15000;
+          persistRestEndTime(newEnd);
+          renderRestTimerUI();
+        }
+      });
+
+      document.getElementById('btn-rest-stop').addEventListener('click', () => {
+        stopRestTimer(false);
+      });
+
+      // =========================================================================
+      // 5. 복귀 시 즉시 동기화
+      // =========================================================================
+      function syncTimersOnResume() {
+        const restEnd = getStoredRestEndTime();
+        if (restEnd) {
+          const remainingMs = restEnd - Date.now();
+          if (remainingMs <= 0) {
+            completeRestTimer();
+          } else {
+            renderRestTimerUI();
+            ensureRestTickLoop();
+          }
+        }
+
+        const wt = getStoredWorkoutTimer();
+        if (wt) {
+          updateTotalWorkoutTimeDisplay();
+          if (wt.isRunning) {
+            ensureWorkoutTickLoop();
+          }
+        }
+
+        updateWakeLockState();
+      }
+
+      document.addEventListener('visibilitychange', () => {
+        if (document.visibilityState === 'visible') {
+          syncTimersOnResume();
+        }
+      });
+
+      window.addEventListener('pageshow', () => {
+        syncTimersOnResume();
+      });
+
+      window.addEventListener('focus', () => {
+        syncTimersOnResume();
+      });
+
+      // =========================================================================
+      // DOM 및 화면 전환
+      // =========================================================================
+      const views = {
+        home: document.getElementById('view-home'),
+        routine: document.getElementById('view-routine'),
+        workout: document.getElementById('view-workout'),
+        stats: document.getElementById('view-stats'),
+        settings: document.getElementById('view-settings')
+      };
+
+      const toastEl = document.getElementById('toast');
+      let toastTimeout = null;
+      function showToast(msg) {
+        toastEl.textContent = msg;
+        toastEl.classList.add('show');
+        clearTimeout(toastTimeout);
+        toastTimeout = setTimeout(() => toastEl.classList.remove('show'), 2300);
+      }
+
+      function switchView(name) {
+        Object.values(views).forEach(v => v.classList.remove('active'));
+        views[name].classList.add('active');
+        window.scrollTo(0, 0);
+        if (name === 'home') renderHome();
+        if (name === 'routine') renderRoutineView();
+        if (name === 'stats') renderStats();
+        if (name === 'settings') renderSettingsView();
+        if (name === 'workout') {
+          renderRestTimerUI();
+          requestAnimationFrame(() => syncDialScrollPositions());
+        }
+      }
+
+      // 이전 기록 조회 헬퍼 (세트 + 메모 반환)
+      function findLastExerciseRecord(exerciseName) {
+        const target = (exerciseName || '').trim().toLowerCase();
+        if (!target) return null;
+
+        const sortedDates = Object.keys(logs)
+          .filter(k => k < selectedDateKey && Array.isArray(logs[k]))
+          .sort()
+          .reverse();
+
+        for (const dateKey of sortedDates) {
+          for (let i = logs[dateKey].length - 1; i >= 0; i--) {
+            const ex = logs[dateKey][i];
+            if ((ex.name || '').trim().toLowerCase() === target && Array.isArray(ex.sets) && ex.sets.length > 0) {
+              return { dateKey, exercise: ex };
+            }
+          }
+        }
+        return null;
+      }
+
+      // ---------------- 1. 홈 화면 ----------------
+      function renderHome() {
+        const monthLabel = document.getElementById('calendar-month-label');
+        monthLabel.textContent = `${viewYear}년 ${viewMonth + 1}월`;
+
+        const monthPrefix = `${viewYear}-${String(viewMonth + 1).padStart(2, '0')}-`;
+        const workoutDaysCount = Object.keys(logs).filter(k => k.startsWith(monthPrefix) && logs[k].length > 0).length;
+        document.getElementById('monthly-streak-badge').textContent = `이번 달 ${workoutDaysCount}일`;
+
+        const grid = document.getElementById('calendar-days-grid');
+        grid.innerHTML = '';
+
+        const firstDay = new Date(viewYear, viewMonth, 1).getDay();
+        const daysInMonth = new Date(viewYear, viewMonth + 1, 0).getDate();
+        const todayKey = toDateKey(today);
+
+        for (let i = 0; i < firstDay; i++) {
+          const emptyCell = document.createElement('div');
+          emptyCell.className = 'day-cell empty';
+          grid.appendChild(emptyCell);
+        }
+
+        for (let day = 1; day <= daysInMonth; day++) {
+          const dateObj = new Date(viewYear, viewMonth, day);
+          const dateKey = toDateKey(dateObj);
+          const hasWorkout = Array.isArray(logs[dateKey]) && logs[dateKey].length > 0;
+
+          const cell = document.createElement('div');
+          cell.className = 'day-cell';
+          if (dateKey === todayKey) cell.classList.add('today');
+          if (dateKey === selectedDateKey) cell.classList.add('selected');
+
+          const numSpan = document.createElement('span');
+          numSpan.className = 'day-num';
+          numSpan.textContent = day;
+          cell.appendChild(numSpan);
+
+          if (hasWorkout) {
+            const dot = document.createElement('span');
+            dot.className = 'workout-dot';
+            cell.appendChild(dot);
+          }
+
+          cell.addEventListener('click', () => {
+            selectedDateKey = dateKey;
+            renderHome();
+          });
+
+          grid.appendChild(cell);
+        }
+
+        renderSelectedDateSummary();
+      }
+
+      function renderSelectedDateSummary() {
+        const d = parseDateKey(selectedDateKey);
+        document.getElementById('selected-date-label').textContent = `${d.getMonth() + 1}월 ${d.getDate()}일 운동`;
+
+        const dayExercises = logs[selectedDateKey] || [];
+        const metaEl = document.getElementById('selected-date-meta');
+        const listEl = document.getElementById('selected-date-summary');
+        const startBtn = document.getElementById('btn-start-workout');
+
+        listEl.innerHTML = '';
+
+        const activeWt = getStoredWorkoutTimer();
+        const hasActiveSessionOnDate = activeWt && activeWt.dateKey === selectedDateKey;
+
+        if (dayExercises.length === 0) {
+          metaEl.textContent = hasActiveSessionOnDate ? '운동 진행 중' : '기록 없음';
+          startBtn.textContent = hasActiveSessionOnDate ? '진행 중인 운동 이어하기' : '운동 시작';
+          const hint = document.createElement('p');
+          hint.className = 'empty-hint';
+          hint.textContent = hasActiveSessionOnDate
+            ? '현재 측정 중인 운동 세션이 있어요. 아래 버튼을 눌러 이어서 기록하세요.'
+            : '아직 기록된 운동이 없어요. 아래 버튼을 눌러 오늘의 세션을 시작해 보세요.';
+          listEl.appendChild(hint);
+        } else {
+          const totalSets = dayExercises.reduce((acc, ex) => acc + ex.sets.length, 0);
+          const totalDurationSec = dayExercises.reduce((acc, ex) => acc + (Number(ex.elapsedSeconds) || 0), 0);
+          const timeText = totalDurationSec > 0 ? ` · ${formatDurationKorean(totalDurationSec)}` : '';
+          metaEl.textContent = `${dayExercises.length}종목 · ${totalSets}set${timeText}`;
+          startBtn.textContent = '운동 이어하기 / 수정';
+
+          dayExercises.forEach(ex => {
+            const item = document.createElement('div');
+            item.className = 'summary-item';
+
+            const maxWeight = ex.sets.reduce((m, s) => Math.max(m, Number(s.weight) || 0), 0);
+            const memoHtml = ex.memo && ex.memo.trim()
+              ? `<div class="summary-item-memo">${escapeHtml(ex.memo.trim())}</div>`
+              : '';
+
+            item.innerHTML = `
+              <div class="summary-item-left">
+                <div class="summary-item-name">${escapeHtml(ex.name)}</div>
+                ${memoHtml}
+              </div>
+              <span class="summary-item-detail">${ex.sets.length}set · 최고 ${maxWeight}kg</span>
+            `;
+            listEl.appendChild(item);
+          });
+        }
+      }
+
+      document.getElementById('prev-month-btn').addEventListener('click', () => {
+        viewMonth -= 1;
+        if (viewMonth < 0) {
+          viewMonth = 11;
+          viewYear -= 1;
+        }
+        renderHome();
+      });
+
+      document.getElementById('next-month-btn').addEventListener('click', () => {
+        viewMonth += 1;
+        if (viewMonth > 11) {
+          viewMonth = 0;
+          viewYear += 1;
+        }
+        renderHome();
+      });
+
+      // ---------------- 2. 루틴 화면 ----------------
+      function renderRoutineView() {
+        const tabsEl = document.getElementById('routine-split-tabs');
+        tabsEl.innerHTML = '';
+
+        ROUTINE_SPLITS.forEach(split => {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = `split-tab-btn ${activeSplit === split ? 'active' : ''}`;
+          btn.textContent = split;
+          btn.addEventListener('click', () => {
+            activeSplit = split;
+            renderRoutineView();
+          });
+          tabsEl.appendChild(btn);
+        });
+
+        const items = routines[activeSplit] || [];
+        document.getElementById('routine-current-count').textContent = `${activeSplit} ${items.length}종목`;
+
+        const listEl = document.getElementById('routine-items-list');
+        listEl.innerHTML = '';
+
+        if (items.length === 0) {
+          const emptyCard = document.createElement('div');
+          emptyCard.className = 'card';
+          emptyCard.innerHTML = `<p class="empty-hint" style="text-align:center; padding: 16px 0;">${activeSplit} 루틴에 등록된 운동이 없어요.<br>위 입력창에서 종목을 추가한 뒤 세트별 무게와 메모를 설정해 보세요.</p>`;
+          listEl.appendChild(emptyCard);
+          return;
+        }
+
+        items.forEach((item, exIdx) => {
+          const card = document.createElement('article');
+          card.className = 'exercise-card';
+          const memoVal = item.memo || '';
+
+          card.innerHTML = `
+            <div class="routine-card-header">
+              <div class="routine-card-title-wrap">
+                <span class="routine-order-num">${exIdx + 1}</span>
+                <h3 class="exercise-title">${escapeHtml(item.name)}</h3>
+              </div>
+              <span class="set-count-pill">${item.sets.length}set</span>
+            </div>
+            <div class="sets-container">
+              ${item.sets.map((s, sIdx) => `
+                <div class="set-row">
+                  <span class="set-index">${sIdx + 1}세트</span>
+                  <label class="metric-input-group">
+                    <input type="number" inputmode="decimal" step="${settings.weightStep}" class="big-number-input" value="${s.weight}" data-rt-ex="${exIdx}" data-rt-set="${sIdx}" data-rt-field="weight" />
+                    <span class="unit-label">kg</span>
+                  </label>
+                  <label class="metric-input-group">
+                    <input type="number" inputmode="numeric" class="big-number-input" value="${s.reps}" data-rt-ex="${exIdx}" data-rt-set="${sIdx}" data-rt-field="reps" />
+                    <span class="unit-label">회</span>
+                  </label>
+                  <button type="button" class="set-del-btn" data-rt-action="remove-set" data-rt-ex="${exIdx}" data-rt-set="${sIdx}" aria-label="세트 삭제">×</button>
+                </div>
+              `).join('')}
+            </div>
+            <div class="exercise-memo-wrap">
+              <input type="text" class="exercise-memo-input" placeholder="메모 입력 (그립, 자극 포인트, 머신 세팅 등)" value="${escapeHtml(memoVal)}" data-rt-ex="${exIdx}" data-rt-action="edit-memo" autocomplete="off" />
+            </div>
+            <div class="card-footer-actions">
+              <button type="button" class="text-action-btn" data-rt-action="add-set" data-rt-ex="${exIdx}">+ 세트 추가</button>
+              <button type="button" class="text-action-btn muted" data-rt-action="remove-exercise" data-rt-ex="${exIdx}">종목 삭제</button>
+            </div>
+          `;
+
+          listEl.appendChild(card);
+        });
+      }
+
+      document.getElementById('routine-items-list').addEventListener('click', (e) => {
+        const addSetBtn = e.target.closest('[data-rt-action="add-set"]');
+        if (addSetBtn) {
+          const exIdx = Number(addSetBtn.dataset.rtEx);
+          const sets = routines[activeSplit][exIdx].sets;
+          const last = sets[sets.length - 1] || { weight: settings.defaultWeight, reps: settings.defaultReps };
+          sets.push({ weight: last.weight, reps: last.reps });
+          saveRoutines(routines);
+          renderRoutineView();
+          return;
+        }
+
+        const removeSetBtn = e.target.closest('[data-rt-action="remove-set"]');
+        if (removeSetBtn) {
+          const exIdx = Number(removeSetBtn.dataset.rtEx);
+          const setIdx = Number(removeSetBtn.dataset.rtSet);
+          if (routines[activeSplit][exIdx].sets.length <= 1) {
+            showToast('최소 1세트는 유지해야 해요');
+            return;
+          }
+          routines[activeSplit][exIdx].sets.splice(setIdx, 1);
+          saveRoutines(routines);
+          renderRoutineView();
+          return;
+        }
+
+        const removeExBtn = e.target.closest('[data-rt-action="remove-exercise"]');
+        if (removeExBtn) {
+          const exIdx = Number(removeExBtn.dataset.rtEx);
+          const removed = routines[activeSplit][exIdx];
+          routines[activeSplit].splice(exIdx, 1);
+          saveRoutines(routines);
+          renderRoutineView();
+          if (removed) showToast(`'${removed.name}' 삭제됨`);
+        }
+      });
+
+      document.getElementById('routine-items-list').addEventListener('input', (e) => {
+        if (e.target.hasAttribute('data-rt-field')) {
+          const exIdx = Number(e.target.dataset.rtEx);
+          const setIdx = Number(e.target.dataset.rtSet);
+          const field = e.target.dataset.rtField;
+          routines[activeSplit][exIdx].sets[setIdx][field] = Number(e.target.value) || 0;
+          saveRoutines(routines);
+          return;
+        }
+
+        if (e.target.dataset.rtAction === 'edit-memo') {
+          const exIdx = Number(e.target.dataset.rtEx);
+          routines[activeSplit][exIdx].memo = e.target.value;
+          saveRoutines(routines);
+        }
+      });
+
+      function addRoutineItem() {
+        const nameInput = document.getElementById('routine-ex-name');
+        const name = nameInput.value.trim();
+        if (!name) {
+          showToast('운동 종목 이름을 입력해 주세요');
+          nameInput.focus();
+          return;
+        }
+
+        const initialSets = Array.from({ length: settings.defaultSets }, () => ({
+          weight: settings.defaultWeight,
+          reps: settings.defaultReps
+        }));
+
+        routines[activeSplit].push({
+          id: 'rt-' + Date.now() + '-' + Math.random().toString(36).slice(2, 6),
+          name,
+          memo: '',
+          sets: initialSets
+        });
+        saveRoutines(routines);
+        nameInput.value = '';
+        renderRoutineView();
+        showToast(`${activeSplit} 루틴에 '${name}' 추가됨`);
+      }
+
+      document.getElementById('btn-add-routine-item').addEventListener('click', addRoutineItem);
+      document.getElementById('routine-ex-name').addEventListener('keydown', (e) => {
+        if (e.key === 'Enter') addRoutineItem();
+      });
+
+      // ---------------- 3. 운동 시작 화면 ----------------
+      function getPreviousRecordText(exerciseName) {
+        const last = findLastExerciseRecord(exerciseName);
+        if (last) {
+          const found = last.exercise;
+          const bestSet = found.sets.reduce((best, cur) => {
+            return (Number(cur.weight) || 0) > (Number(best.weight) || 0) ? cur : best;
+          }, found.sets[0]);
+          return `이전 기록(${last.dateKey}) · 최고 ${bestSet.weight}kg × ${bestSet.reps}회 (${found.sets.length}set)`;
+        }
+        return '이전 기록 없음 · 무게와 횟수를 입력해 보세요';
+      }
+
+      function openWorkoutView() {
+        unlockAudioContext();
+        const d = parseDateKey(selectedDateKey);
+        document.getElementById('workout-date-title').textContent =
+          `${d.getFullYear()}년 ${d.getMonth() + 1}월 ${d.getDate()}일 운동`;
+
+        const storedWt = getStoredWorkoutTimer();
+        const draftRaw = localStorage.getItem(WORKOUT_DRAFT_KEY);
+        let restoredFromDraft = false;
+
+        if (storedWt && storedWt.dateKey === selectedDateKey && draftRaw) {
+          try {
+            const draft = JSON.parse(draftRaw);
+            if (draft && draft.dateKey === selectedDateKey && Array.isArray(draft.exercises)) {
+              activeExercises = draft.exercises;
+              restoredFromDraft = true;
+            }
+          } catch (e) {}
+        }
+
+        if (!restoredFromDraft) {
+          const existing = logs[selectedDateKey];
+          if (existing && existing.length > 0) {
+            activeExercises = JSON.parse(JSON.stringify(existing));
+          } else {
+            activeExercises = [];
+          }
+        }
+
+        if (storedWt && storedWt.dateKey === selectedDateKey) {
+          updateTotalWorkoutTimeDisplay();
+          if (storedWt.isRunning) ensureWorkoutTickLoop();
+        } else {
+          const existing = logs[selectedDateKey] || [];
+          const prevSavedSec = existing.reduce((acc, ex) => acc + (Number(ex.elapsedSeconds) || 0), 0);
+          startWorkoutTimer(selectedDateKey, prevSavedSec);
+        }
+
+        saveWorkoutDraft();
+        renderWorkoutCards();
+        switchView('workout');
+        updateWakeLockState();
+      }
+
+      document.getElementById('workout-total-time-badge').addEventListener('click', () => {
+        unlockAudioContext();
+        const st = getStoredWorkoutTimer();
+        if (st && st.isRunning) {
+          pauseWorkoutTimer();
+          showToast('총 운동 시간을 일시정지했어요');
+        } else {
+          resumeWorkoutTimer();
+          showToast('총 운동 시간 측정을 재개했어요');
+        }
+      });
+
+      document.getElementById('btn-reset-total-timer').addEventListener('click', () => {
+        resetWorkoutTimer();
+      });
+
+      function renderWorkoutCards() {
+        updateTotalWorkoutTimeDisplay();
+        const container = document.getElementById('exercise-cards-container');
+        container.innerHTML = '';
+
+        if (activeExercises.length === 0) {
+          const emptyCard = document.createElement('div');
+          emptyCard.className = 'card';
+          emptyCard.innerHTML = `
+            <p class="empty-hint" style="text-align:center; padding: 14px 0 4px;">
+              아직 추가된 운동 종목이 없어요.<br>저장된 루틴을 불러오거나 아래에서 종목을 추가해 주세요.
+            </p>
+            <div class="empty-workout-actions">
+              <button type="button" class="inline-routine-cta" data-action="quick-load-routine">루틴 불러오기</button>
+            </div>
+          `;
+          container.appendChild(emptyCard);
+          return;
+        }
+
+        activeExercises.forEach((ex, exIdx) => {
+          const card = document.createElement('article');
+          card.className = 'exercise-card';
+
+          const prevHint = getPreviousRecordText(ex.name);
+          const memoVal = ex.memo || '';
+
+          card.innerHTML = `
+            <div class="exercise-overview">
+              <h3 class="exercise-title">${escapeHtml(ex.name)}</h3>
+              <div class="exercise-metrics">
+                <span class="set-count-pill">${ex.sets.length}set</span>
+              </div>
+            </div>
+            <p class="prev-record-hint">${escapeHtml(prevHint)}</p>
+            <div class="sets-container">
+              ${ex.sets.map((s, sIdx) => `
+                <div class="set-row ${s.completed ? 'completed' : ''}">
+                  <span class="set-index">${sIdx + 1}세트</span>
+                  <label class="metric-input-group">
+                    <input type="number" inputmode="decimal" step="${settings.weightStep}" class="big-number-input" value="${s.weight}" data-ex="${exIdx}" data-set="${sIdx}" data-field="weight" />
+                    <span class="unit-label">kg</span>
+                  </label>
+                  <label class="metric-input-group">
+                    <input type="number" inputmode="numeric" class="big-number-input" value="${s.reps}" data-ex="${exIdx}" data-set="${sIdx}" data-field="reps" />
+                    <span class="unit-label">회</span>
+                  </label>
+                  <button type="button" class="set-check-btn ${s.completed ? 'checked' : ''}" data-action="toggle-set" data-ex="${exIdx}" data-set="${sIdx}" aria-label="세트 완료">✓</button>
+                  <button type="button" class="set-del-btn" data-action="remove-set" data-ex="${exIdx}" data-set="${sIdx}" aria-label="세트 삭제">×</button>
+                </div>
+              `).join('')}
+            </div>
+            <div class="exercise-memo-wrap">
+              <input type="text" class="exercise-memo-input" placeholder="메모 입력 (그립, 자극 포인트, 머신 세팅 등)" value="${escapeHtml(memoVal)}" data-ex="${exIdx}" data-action="edit-memo" autocomplete="off" />
+            </div>
+            <div class="card-footer-actions">
+              <button type="button" class="text-action-btn" data-action="add-set" data-ex="${exIdx}">+ 세트 추가</button>
+              <button type="button" class="text-action-btn muted" data-action="remove-exercise" data-ex="${exIdx}">종목 삭제</button>
+            </div>
+          `;
+
+          container.appendChild(card);
+        });
+      }
+
+      document.getElementById('exercise-cards-container').addEventListener('click', (e) => {
+        if (e.target.closest('[data-action="quick-load-routine"]')) {
+          openLoadRoutineSheet();
+          return;
+        }
+
+        const checkBtn = e.target.closest('[data-action="toggle-set"]');
+        if (checkBtn) {
+          unlockAudioContext();
+          const exIdx = Number(checkBtn.dataset.ex);
+          const setIdx = Number(checkBtn.dataset.set);
+          const nowCompleted = !activeExercises[exIdx].sets[setIdx].completed;
+          activeExercises[exIdx].sets[setIdx].completed = nowCompleted;
+          saveWorkoutDraft();
+          renderWorkoutCards();
+          if (nowCompleted && settings.restSeconds > 0) {
+            startRestTimer(settings.restSeconds);
+          }
+          return;
+        }
+
+        const removeSetBtn = e.target.closest('[data-action="remove-set"]');
+        if (removeSetBtn) {
+          const exIdx = Number(removeSetBtn.dataset.ex);
+          const setIdx = Number(removeSetBtn.dataset.set);
+          if (activeExercises[exIdx].sets.length <= 1) {
+            showToast('최소 1세트는 유지해야 해요');
+            return;
+          }
+          activeExercises[exIdx].sets.splice(setIdx, 1);
+          saveWorkoutDraft();
+          renderWorkoutCards();
+          return;
+        }
+
+        const addSetBtn = e.target.closest('[data-action="add-set"]');
+        if (addSetBtn) {
+          const exIdx = Number(addSetBtn.dataset.ex);
+          const sets = activeExercises[exIdx].sets;
+          const last = sets[sets.length - 1] || { weight: settings.defaultWeight, reps: settings.defaultReps };
+          sets.push({ weight: last.weight, reps: last.reps, completed: false });
+          saveWorkoutDraft();
+          renderWorkoutCards();
+          return;
+        }
+
+        const removeExBtn = e.target.closest('[data-action="remove-exercise"]');
+        if (removeExBtn) {
+          const exIdx = Number(removeExBtn.dataset.ex);
+          activeExercises.splice(exIdx, 1);
+          saveWorkoutDraft();
+          renderWorkoutCards();
+          showToast('운동 종목을 삭제했어요');
+        }
+      });
+
+      document.getElementById('exercise-cards-container').addEventListener('input', (e) => {
+        if (e.target.classList.contains('big-number-input')) {
+          const exIdx = Number(e.target.dataset.ex);
+          const setIdx = Number(e.target.dataset.set);
+          const field = e.target.dataset.field;
+          activeExercises[exIdx].sets[setIdx][field] = Number(e.target.value) || 0;
+          saveWorkoutDraft();
+          return;
+        }
+
+        if (e.target.dataset.action === 'edit-memo') {
+          const exIdx = Number(e.target.dataset.ex);
+          activeExercises[exIdx].memo = e.target.value;
+          saveWorkoutDraft();
+        }
+      });
+
+      // ---------------- 루틴 불러오기 바텀 시트 ----------------
+      const loadRoutineBackdrop = document.getElementById('load-routine-sheet');
+      const routineLoadListEl = document.getElementById('routine-load-list');
+
+      function openLoadRoutineSheet() {
+        routineLoadListEl.innerHTML = '';
+
+        ROUTINE_SPLITS.forEach(split => {
+          const items = routines[split] || [];
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'routine-load-card';
+
+          const previewText = items.length > 0
+            ? items.map(x => `${x.name} (${x.sets.length}set)`).join(' · ')
+            : '등록된 종목 없음';
+
+          btn.innerHTML = `
+            <div>
+              <div class="routine-load-name">${split}</div>
+              <div class="routine-load-preview">${escapeHtml(previewText)}</div>
+            </div>
+            <span class="routine-load-badge">${items.length}종목</span>
+          `;
+
+          btn.addEventListener('click', () => {
+            if (items.length === 0) {
+              showToast(`'${split}' 루틴이 비어 있어요. 홈의 루틴에서 종목을 추가해 주세요`);
+              return;
+            }
+            items.forEach((rtItem, idx) => {
+              const setsArr = rtItem.sets.map(s => ({
+                weight: Number(s.weight) || 0,
+                reps: Number(s.reps) || 0,
+                completed: false
+              }));
+              activeExercises.push({
+                id: 'ex-' + Date.now() + '-' + idx + '-' + Math.random().toString(36).slice(2, 5),
+                name: rtItem.name,
+                elapsedSeconds: 0,
+                memo: rtItem.memo || '',
+                sets: setsArr
+              });
+            });
+            saveWorkoutDraft();
+            closeLoadRoutineSheet();
+            renderWorkoutCards();
+            showToast(`'${split}' 루틴 ${items.length}종목을 불러왔어요`);
+          });
+
+          routineLoadListEl.appendChild(btn);
+        });
+
+        loadRoutineBackdrop.classList.add('open');
+      }
+
+      function closeLoadRoutineSheet() {
+        loadRoutineBackdrop.classList.remove('open');
+      }
+
+      document.getElementById('btn-open-load-routine').addEventListener('click', openLoadRoutineSheet);
+      loadRoutineBackdrop.addEventListener('click', (e) => {
+        if (e.target === loadRoutineBackdrop) closeLoadRoutineSheet();
+      });
+
+      // ---------------- 종목 추가 & 폴더 관리 & 꾹 누르기 액션 ----------------
+      const sheetBackdrop = document.getElementById('add-exercise-sheet');
+      const newExInput = document.getElementById('new-exercise-input');
+      const saveTargetHint = document.getElementById('save-target-hint');
+      const folderCreateBox = document.getElementById('folder-create-box');
+      const newFolderInput = document.getElementById('new-folder-input');
+      const folderTabsContainer = document.getElementById('folder-tabs');
+      const presetChipsContainer = document.getElementById('preset-chips');
+      const savedItemsGuide = document.getElementById('saved-items-guide');
+
+      // 꾹 누르기 시트 DOM
+      const chipActionBackdrop = document.getElementById('chip-action-sheet');
+      const chipActionTitle = document.getElementById('chip-action-title');
+      const chipActionFolderBadge = document.getElementById('chip-action-folder-badge');
+      const chipActionMenu = document.getElementById('chip-action-menu');
+      const chipEditForm = document.getElementById('chip-edit-form');
+      const editChipNameInput = document.getElementById('edit-chip-name-input');
+      const editFolderListEl = document.getElementById('edit-folder-list');
+
+      let activeActionItemId = null;
+      let selectedEditFolderId = null;
+      let actionSheetOpenedAt = 0;
+
+      function openChipActionSheet(itemId) {
+        const item = library.items.find(x => x.id === itemId);
+        if (!item) return;
+
+        activeActionItemId = itemId;
+        selectedEditFolderId = item.folderId || null;
+        actionSheetOpenedAt = Date.now();
+
+        const folderObj = item.folderId ? library.folders.find(f => f.id === item.folderId) : null;
+        chipActionTitle.textContent = item.name;
+        chipActionFolderBadge.textContent = folderObj ? folderObj.name : '폴더 미지정';
+
+        chipActionMenu.style.display = 'flex';
+        chipEditForm.classList.remove('open');
+        chipActionBackdrop.classList.add('open');
+      }
+
+      function closeChipActionSheet() {
+        chipActionBackdrop.classList.remove('open');
+        activeActionItemId = null;
+      }
+
+      function renderEditFolderChoices() {
+        editFolderListEl.innerHTML = '';
+
+        const noneBtn = document.createElement('button');
+        noneBtn.type = 'button';
+        noneBtn.className = `edit-folder-pill ${selectedEditFolderId === null ? 'active' : ''}`;
+        noneBtn.textContent = '미지정';
+        noneBtn.addEventListener('click', () => {
+          selectedEditFolderId = null;
+          renderEditFolderChoices();
+        });
+        editFolderListEl.appendChild(noneBtn);
+
+        library.folders.forEach(folder => {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = `edit-folder-pill ${selectedEditFolderId === folder.id ? 'active' : ''}`;
+          btn.textContent = folder.name;
+          btn.addEventListener('click', () => {
+            selectedEditFolderId = folder.id;
+            renderEditFolderChoices();
+          });
+          editFolderListEl.appendChild(btn);
+        });
+      }
+
+      document.getElementById('btn-chip-edit').addEventListener('click', () => {
+        const item = library.items.find(x => x.id === activeActionItemId);
+        if (!item) return;
+        selectedEditFolderId = item.folderId || null;
+        editChipNameInput.value = item.name;
+        renderEditFolderChoices();
+        chipActionMenu.style.display = 'none';
+        chipEditForm.classList.add('open');
+        setTimeout(() => editChipNameInput.focus(), 60);
+      });
+
+      document.getElementById('btn-chip-delete').addEventListener('click', () => {
+        const item = library.items.find(x => x.id === activeActionItemId);
+        if (!item) return;
+        const deletedName = item.name;
+        library.items = library.items.filter(x => x.id !== item.id);
+        saveLibrary(library);
+        closeChipActionSheet();
+        renderFolderUI();
+        showToast(`'${deletedName}' 삭제됨`);
+      });
+
+      document.getElementById('btn-chip-cancel').addEventListener('click', closeChipActionSheet);
+      document.getElementById('btn-edit-chip-cancel').addEventListener('click', () => {
+        chipEditForm.classList.remove('open');
+        chipActionMenu.style.display = 'flex';
+      });
+
+      function saveChipEdit() {
+        const item = library.items.find(x => x.id === activeActionItemId);
+        if (!item) return;
+
+        const newName = editChipNameInput.value.trim();
+        if (!newName) {
+          showToast('운동 종목 이름을 입력해 주세요');
+          editChipNameInput.focus();
+          return;
+        }
+
+        const targetFolderId = selectedEditFolderId || null;
+        const duplicate = library.items.some(
+          x => x.id !== item.id
+            && x.name.trim().toLowerCase() === newName.toLowerCase()
+            && (x.folderId || null) === targetFolderId
+        );
+        if (duplicate) {
+          showToast('해당 폴더에 같은 이름의 종목이 이미 있어요');
+          return;
+        }
+
+        item.name = newName;
+        item.folderId = targetFolderId;
+        saveLibrary(library);
+        closeChipActionSheet();
+        renderFolderUI();
+        showToast(`'${newName}' 수정 완료`);
+      }
+
+      document.getElementById('btn-edit-chip-save').addEventListener('click', saveChipEdit);
+      editChipNameInput.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter') saveChipEdit();
+      });
+
+      chipActionBackdrop.addEventListener('click', (e) => {
+        if (e.target === chipActionBackdrop && Date.now() - actionSheetOpenedAt > 250) {
+          closeChipActionSheet();
+        }
+      });
+
+      function renderFolderUI() {
+        if (activeFolderId !== 'ALL' && !library.folders.some(f => f.id === activeFolderId)) {
+          activeFolderId = 'ALL';
+        }
+
+        const currentFolder = library.folders.find(f => f.id === activeFolderId);
+        if (currentFolder) {
+          saveTargetHint.textContent = `추가 시 '${currentFolder.name}' 폴더에도 자동 저장돼요`;
+        } else {
+          saveTargetHint.textContent = '추가 시 내 종목 목록에 자동 저장돼요';
+        }
+
+        folderTabsContainer.innerHTML = '';
+
+        const allWrap = document.createElement('div');
+        allWrap.className = `folder-tab-wrap ${activeFolderId === 'ALL' ? 'active' : ''}`;
+        const allBtn = document.createElement('button');
+        allBtn.type = 'button';
+        allBtn.className = 'folder-tab-btn';
+        allBtn.textContent = '전체';
+        allBtn.addEventListener('click', () => {
+          activeFolderId = 'ALL';
+          renderFolderUI();
+        });
+        allWrap.appendChild(allBtn);
+        folderTabsContainer.appendChild(allWrap);
+
+        library.folders.forEach(folder => {
+          const wrap = document.createElement('div');
+          wrap.className = `folder-tab-wrap has-del ${activeFolderId === folder.id ? 'active' : ''}`;
+
+          const tabBtn = document.createElement('button');
+          tabBtn.type = 'button';
+          tabBtn.className = 'folder-tab-btn';
+          tabBtn.textContent = folder.name;
+          tabBtn.addEventListener('click', () => {
+            activeFolderId = folder.id;
+            renderFolderUI();
+          });
+
+          const delBtn = document.createElement('button');
+          delBtn.type = 'button';
+          delBtn.className = 'folder-tab-del';
+          delBtn.textContent = '×';
+          delBtn.setAttribute('aria-label', `${folder.name} 폴더 삭제`);
+          delBtn.addEventListener('click', (e) => {
+            e.stopPropagation();
+            library.folders = library.folders.filter(f => f.id !== folder.id);
+            library.items = library.items.filter(item => item.folderId !== folder.id);
+            if (activeFolderId === folder.id) activeFolderId = 'ALL';
+            saveLibrary(library);
+            renderFolderUI();
+            showToast(`'${folder.name}' 폴더를 삭제했어요`);
+          });
+
+          wrap.appendChild(tabBtn);
+          wrap.appendChild(delBtn);
+          folderTabsContainer.appendChild(wrap);
+        });
+
+        presetChipsContainer.innerHTML = '';
+        const visibleItems = activeFolderId === 'ALL'
+          ? library.items
+          : library.items.filter(item => item.folderId === activeFolderId);
+
+        if (visibleItems.length === 0) {
+          savedItemsGuide.style.display = 'none';
+          const emptyHint = document.createElement('p');
+          emptyHint.className = 'empty-hint';
+          emptyHint.style.padding = '6px 2px';
+          emptyHint.style.fontSize = '13px';
+          if (currentFolder) {
+            emptyHint.textContent = `'${currentFolder.name}' 폴더에 저장된 종목이 없어요. 위 입력창에 운동 이름을 적어 추가해 보세요.`;
+          } else {
+            emptyHint.textContent = '저장된 운동 종목이 없어요. 폴더를 만들거나 운동 이름을 입력해 추가해 보세요.';
+          }
+          presetChipsContainer.appendChild(emptyHint);
+          return;
+        }
+
+        savedItemsGuide.style.display = 'block';
+
+        visibleItems.forEach(item => {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'preset-chip-btn';
+
+          const folderObj = item.folderId ? library.folders.find(f => f.id === item.folderId) : null;
+          if (activeFolderId === 'ALL' && folderObj) {
+            btn.innerHTML = `<span class="chip-folder-badge">${escapeHtml(folderObj.name)}</span><span>${escapeHtml(item.name)}</span>`;
+          } else {
+            btn.textContent = item.name;
+          }
+
+          let pressTimer = null;
+          let startX = 0;
+          let startY = 0;
+          let lastLongPressAt = 0;
+
+          const cancelPress = () => {
+            if (pressTimer) {
+              clearTimeout(pressTimer);
+              pressTimer = null;
+            }
+            btn.classList.remove('pressing');
+          };
+
+          btn.addEventListener('pointerdown', (e) => {
+            if (e.pointerType === 'mouse' && e.button !== 0) return;
+            startX = e.clientX;
+            startY = e.clientY;
+            btn.classList.add('pressing');
+            pressTimer = setTimeout(() => {
+              pressTimer = null;
+              lastLongPressAt = Date.now();
+              btn.classList.remove('pressing');
+              try {
+                if (navigator.vibrate) navigator.vibrate(25);
+              } catch (_) {}
+              openChipActionSheet(item.id);
+            }, 450);
+          });
+
+          btn.addEventListener('pointermove', (e) => {
+            if (!pressTimer) return;
+            if (Math.hypot(e.clientX - startX, e.clientY - startY) > 10) {
+              cancelPress();
+            }
+          });
+
+          btn.addEventListener('pointerup', cancelPress);
+          btn.addEventListener('pointercancel', cancelPress);
+          btn.addEventListener('pointerleave', cancelPress);
+
+          btn.addEventListener('contextmenu', (e) => {
+            e.preventDefault();
+            cancelPress();
+            lastLongPressAt = Date.now();
+            openChipActionSheet(item.id);
+          });
+
+          btn.addEventListener('click', (e) => {
+            if (Date.now() - lastLongPressAt < 600) {
+              e.preventDefault();
+              e.stopPropagation();
+              return;
+            }
+            addNewExercise(item.name, false);
+          });
+
+          presetChipsContainer.appendChild(btn);
+        });
+      }
+
+      function openAddSheet() {
+        newExInput.value = '';
+        newFolderInput.value = '';
+        folderCreateBox.classList.remove('open');
+        renderFolderUI();
+        sheetBackdrop.classList.add('open');
+      }
+
+      function closeAddSheet() {
+        sheetBackdrop.classList.remove('open');
+      }
+
+      function createFolder() {
+        const name = newFolderInput.value.trim();
+        if (!name) {
+          showToast('폴더 이름을 입력해 주세요');
+          return;
+        }
+        if (library.folders.some(f => f.name === name)) {
+          showToast('이미 같은 이름의 폴더가 있어요');
+          return;
+        }
+        const newFolder = {
+          id: 'folder-' + Date.now(),
+          name
+        };
+        library.folders.push(newFolder);
+        saveLibrary(library);
+        activeFolderId = newFolder.id;
+        newFolderInput.value = '';
+        folderCreateBox.classList.remove('open');
+        renderFolderUI();
+        showToast(`'${name}' 폴더를 만들었어요`);
+      }
+
+      function addNewExercise(name, saveToLibraryFlag = true) {
+        const trimmed = name.trim();
+        if (!trimmed) {
+          showToast('운동 종목 이름을 입력해 주세요');
+          return;
+        }
+
+        if (saveToLibraryFlag) {
+          const targetFolderId = activeFolderId === 'ALL' ? null : activeFolderId;
+          const alreadyExists = library.items.some(
+            item => item.name.trim().toLowerCase() === trimmed.toLowerCase()
+              && (item.folderId || null) === targetFolderId
+          );
+          if (!alreadyExists) {
+            library.items.push({
+              id: 'item-' + Date.now() + '-' + Math.random().toString(36).slice(2, 6),
+              name: trimmed,
+              folderId: targetFolderId
+            });
+            saveLibrary(library);
+          }
+        }
+
+        // 이전 마지막 기록 및 메모 그대로 가져오기
+        const lastRecord = findLastExerciseRecord(trimmed);
+        let initialSets;
+        let initialMemo = '';
+
+        if (lastRecord) {
+          initialSets = lastRecord.exercise.sets.map(s => ({
+            weight: Number(s.weight) || 0,
+            reps: Number(s.reps) || 0,
+            completed: false
+          }));
+          initialMemo = lastRecord.exercise.memo || '';
+        } else {
+          initialSets = Array.from({ length: settings.defaultSets }, () => ({
+            weight: settings.defaultWeight,
+            reps: settings.defaultReps,
+            completed: false
+          }));
+        }
+
+        activeExercises.push({
+          id: 'ex-' + Date.now(),
+          name: trimmed,
+          elapsedSeconds: 0,
+          memo: initialMemo,
+          sets: initialSets
+        });
+        saveWorkoutDraft();
+        closeAddSheet();
+        renderWorkoutCards();
+
+        if (lastRecord) {
+          const d = parseDateKey(lastRecord.dateKey);
+          const dateLabel = `${d.getMonth() + 1}/${d.getDate()}`;
+          showToast(initialMemo.trim()
+            ? `이전 기록(${dateLabel})과 메모를 불러왔어요`
+            : `이전 기록(${dateLabel})을 불러왔어요`);
+        }
+
+        setTimeout(() => {
+          window.scrollTo({ top: document.body.scrollHeight, behavior: 'smooth' });
+        }, 60);
+      }
+
+      document.getElementById('btn-bottom-add').addEventListener('click', openAddSheet);
+      document.getElementById('btn-header-add').addEventListener('click', openAddSheet);
+      sheetBackdrop.addEventListener('click', (e) => {
+        if (e.target === sheetBackdrop) closeAddSheet();
+      });
+
+      document.getElementById('btn-toggle-folder-form').addEventListener('click', () => {
+        folderCreateBox.classList.toggle('open');
+        if (folderCreateBox.classList.contains('open')) {
+          newFolderInput.focus();
+        }
+      });
+
+      document.getElementById('btn-create-folder').addEventListener('click', createFolder);
+      newFolderInput.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter') createFolder();
+      });
+
+      document.getElementById('btn-confirm-add-exercise').addEventListener('click', () => {
+        addNewExercise(newExInput.value, true);
+      });
+      newExInput.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter') addNewExercise(newExInput.value, true);
+      });
+
+      // 기록 저장
+      document.getElementById('btn-finish-workout').addEventListener('click', () => {
+        const totalSec = getCurrentTotalWorkoutSeconds();
+        stopRestTimer(true);
+        clearWorkoutTimerStorage();
+
+        if (activeExercises.length === 0) {
+          delete logs[selectedDateKey];
+          saveLogs(logs);
+          showToast('운동 기록이 비워졌어요');
+        } else {
+          activeExercises.forEach((ex, idx) => {
+            ex.elapsedSeconds = idx === 0 ? totalSec : 0;
+          });
+          logs[selectedDateKey] = activeExercises;
+          saveLogs(logs);
+          const timeMsg = totalSec > 0 ? ` (총 ${formatDurationKorean(totalSec)})` : '';
+          showToast(`운동 기록이 저장됐어요${timeMsg}`);
+        }
+        switchView('home');
+      });
+
+      // ---------------- 4. 통계 화면 & 폴더 연동 방사형 그래프 ----------------
+      function renderRadarControls() {
+        const periodTabs = document.getElementById('radar-period-tabs');
+        const metricTabs = document.getElementById('radar-metric-tabs');
+
+        const periods = [
+          { id: 'month', label: '이번 달' },
+          { id: '30d', label: '최근 30일' },
+          { id: 'all', label: '전체' }
+        ];
+        const metrics = [
+          { id: 'sets', label: '세트 수' },
+          { id: 'volume', label: '볼륨 (kg)' },
+          { id: 'days', label: '운동 일수' }
+        ];
+
+        periodTabs.innerHTML = '';
+        periods.forEach(p => {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = `radar-seg-btn ${radarPeriod === p.id ? 'active' : ''}`;
+          btn.textContent = p.label;
+          btn.addEventListener('click', () => {
+            radarPeriod = p.id;
+            renderRadarSection();
+          });
+          periodTabs.appendChild(btn);
+        });
+
+        metricTabs.innerHTML = '';
+        metrics.forEach(m => {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = `radar-seg-btn ${radarMetric === m.id ? 'active' : ''}`;
+          btn.textContent = m.label;
+          btn.addEventListener('click', () => {
+            radarMetric = m.id;
+            renderRadarSection();
+          });
+          metricTabs.appendChild(btn);
+        });
+      }
+
+      function formatRadarMetricValue(val) {
+        if (radarMetric === 'sets') return `${val}set`;
+        if (radarMetric === 'volume') return `${Math.round(val).toLocaleString()}kg`;
+        return `${val}일`;
+      }
+
+      function renderRadarSection() {
+        renderRadarControls();
+
+        const metaEl = document.getElementById('radar-folder-count-meta');
+        const bodyEl = document.getElementById('radar-chart-body');
+        const folders = library.folders || [];
+        metaEl.textContent = `${folders.length}개 폴더`;
+
+        if (folders.length === 0) {
+          bodyEl.innerHTML = `<p class="empty-hint" style="text-align:center; padding: 14px 0 8px;">아직 생성된 운동 폴더가 없어요.<br><strong>운동 시작 → + 운동 종목 추가 → + 폴더 만들기</strong>에서<br>부위별 폴더를 만들면 이곳에 방사형 그래프가 표시돼요.</p>`;
+          return;
+        }
+
+        // 종목명 → 폴더 ID 매핑 (대소문자·공백 무시)
+        const validFolderIds = new Set(folders.map(f => f.id));
+        const nameToFolderIds = new Map();
+        (library.items || []).forEach(item => {
+          if (!item.folderId || !validFolderIds.has(item.folderId)) return;
+          const norm = (item.name || '').trim().toLowerCase();
+          if (!norm) return;
+          if (!nameToFolderIds.has(norm)) nameToFolderIds.set(norm, new Set());
+          nameToFolderIds.get(norm).add(item.folderId);
+        });
+
+        // 기간 필터링
+        const monthPrefix = `${today.getFullYear()}-${String(today.getMonth() + 1).padStart(2, '0')}-`;
+        const d30 = new Date(today);
+        d30.setDate(today.getDate() - 29);
+        const cutoff30Key = toDateKey(d30);
+
+        const dateKeys = Object.keys(logs).filter(k => {
+          if (!Array.isArray(logs[k]) || logs[k].length === 0) return false;
+          if (radarPeriod === 'month') return k.startsWith(monthPrefix);
+          if (radarPeriod === '30d') return k >= cutoff30Key;
+          return true;
+        });
+
+        const folderStats = {};
+        folders.forEach(f => {
+          folderStats[f.id] = { id: f.id, name: f.name, sets: 0, volume: 0, daysSet: new Set() };
+        });
+
+        const unmappedNames = new Set();
+
+        dateKeys.forEach(dateKey => {
+          logs[dateKey].forEach(ex => {
+            const norm = (ex.name || '').trim().toLowerCase();
+            const matched = nameToFolderIds.get(norm);
+            if (!matched || matched.size === 0) {
+              unmappedNames.add(ex.name);
+              return;
+            }
+            const setsArr = Array.isArray(ex.sets) ? ex.sets : [];
+            const exSets = setsArr.length;
+            const exVol = setsArr.reduce((sum, s) => sum + (Number(s.weight) || 0) * (Number(s.reps) || 0), 0);
+
+            matched.forEach(fid => {
+              if (!folderStats[fid]) return;
+              folderStats[fid].sets += exSets;
+              folderStats[fid].volume += exVol;
+              folderStats[fid].daysSet.add(dateKey);
+            });
+          });
+        });
+
+        const entries = folders.map(f => {
+          const st = folderStats[f.id];
+          const val = radarMetric === 'sets'
+            ? st.sets
+            : (radarMetric === 'volume' ? st.volume : st.daysSet.size);
+          return { id: f.id, name: f.name, value: val };
+        });
+
+        const maxVal = Math.max(...entries.map(e => e.value), 0);
+        const totalSum = entries.reduce((acc, e) => acc + e.value, 0);
+
+        let html = '';
+
+        // 3개 이상이면 SVG 방사형 그래프 렌더링
+        if (entries.length >= 3) {
+          const N = entries.length;
+          const cx = 180;
+          const cy = 152;
+          const maxR = 82;
+          const labelR = 108;
+
+          const getPoint = (i, radius) => {
+            const angle = -Math.PI / 2 + (2 * Math.PI * i) / N;
+            return {
+              x: cx + Math.cos(angle) * radius,
+              y: cy + Math.sin(angle) * radius,
+              cos: Math.cos(angle),
+              sin: Math.sin(angle)
+            };
+          };
+
+          // 동심 다각형 그리드 (25%, 50%, 75%, 100%)
+          let gridsSvg = '';
+          [0.25, 0.5, 0.75, 1].forEach(level => {
+            const pts = entries.map((_, i) => {
+              const p = getPoint(i, maxR * level);
+              return `${p.x.toFixed(1)},${p.y.toFixed(1)}`;
+            }).join(' ');
+            gridsSvg += `<polygon points="${pts}" fill="none" stroke="var(--radar-grid)" stroke-width="${level === 1 ? '1.3' : '0.9'}" />`;
+          });
+
+          // 축 선
+          let axesSvg = '';
+          entries.forEach((_, i) => {
+            const p = getPoint(i, maxR);
+            axesSvg += `<line x1="${cx}" y1="${cy}" x2="${p.x.toFixed(1)}" y2="${p.y.toFixed(1)}" stroke="var(--radar-grid)" stroke-width="0.9" />`;
+          });
+
+          // 데이터 폴리곤 + 꼭짓점 점
+          let dataSvg = '';
+          if (maxVal > 0) {
+            const dataPts = entries.map((e, i) => {
+              const r = (e.value / maxVal) * maxR;
+              const p = getPoint(i, r);
+              return `${p.x.toFixed(1)},${p.y.toFixed(1)}`;
+            }).join(' ');
+            dataSvg += `<polygon points="${dataPts}" fill="var(--accent-primary)" fill-opacity="0.18" stroke="var(--accent-primary)" stroke-width="2.2" stroke-linejoin="round" />`;
+            entries.forEach((e, i) => {
+              const r = (e.value / maxVal) * maxR;
+              const p = getPoint(i, r);
+              dataSvg += `<circle cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="3.8" fill="var(--accent-primary)" stroke="var(--bg-surface)" stroke-width="1.5" />`;
+            });
+          } else {
+            dataSvg += `<circle cx="${cx}" cy="${cy}" r="3.5" fill="var(--radar-grid)" />`;
+          }
+
+          // 꼭짓점 라벨
+          let labelsSvg = '';
+          entries.forEach((e, i) => {
+            const p = getPoint(i, labelR);
+            const anchor = Math.abs(p.cos) < 0.25 ? 'middle' : (p.cos > 0 ? 'start' : 'end');
+            const nameY = p.sin < -0.5 ? p.y - 8 : (p.sin > 0.5 ? p.y + 2 : p.y - 3);
+            const valY = nameY + 15;
+            const shortName = e.name.length > 6 ? e.name.slice(0, 5) + '…' : e.name;
+
+            labelsSvg += `
+              <text x="${p.x.toFixed(1)}" y="${nameY.toFixed(1)}" text-anchor="${anchor}" fill="var(--text-primary)" font-size="12" font-weight="700">${escapeHtml(shortName)}</text>
+              <text x="${p.x.toFixed(1)}" y="${valY.toFixed(1)}" text-anchor="${anchor}" fill="var(--text-tertiary)" font-size="11" font-weight="600">${escapeHtml(formatRadarMetricValue(e.value))}</text>
+            `;
+          });
+
+          html += `
+            <div class="radar-svg-wrap">
+              <svg class="radar-svg" viewBox="0 0 360 304" role="img" aria-label="부위별 운동 밸런스 방사형 그래프">
+                ${gridsSvg}
+                ${axesSvg}
+                ${dataSvg}
+                ${labelsSvg}
+              </svg>
+            </div>
+          `;
+        } else {
+          html += `<p class="radar-note" style="margin-top: 0; margin-bottom: 12px;">폴더를 3개 이상 만들면 다각형 방사형 그래프가 그려져요.</p>`;
+        }
+
+        // 부위별 상세 비중 바
+        const sortedEntries = entries.slice().sort((a, b) => b.value - a.value);
+        html += `<div class="radar-breakdown-list">`;
+        sortedEntries.forEach(e => {
+          const sharePct = totalSum > 0 ? Math.round((e.value / totalSum) * 100) : 0;
+          const widthPct = maxVal > 0 ? Math.round((e.value / maxVal) * 100) : 0;
+          html += `
+            <div class="radar-breakdown-item">
+              <div class="radar-breakdown-top">
+                <span class="radar-breakdown-name">${escapeHtml(e.name)}</span>
+                <span class="radar-breakdown-val">${escapeHtml(formatRadarMetricValue(e.value))} · ${sharePct}%</span>
+              </div>
+              <div class="radar-bar-track">
+                <div class="radar-bar-fill" style="width: ${widthPct}%;"></div>
+              </div>
+            </div>
+          `;
+        });
+        html += `</div>`;
+
+        if (maxVal === 0) {
+          html += `<p class="radar-note">선택한 기간에 폴더에 연결된 운동 기록이 없어요.<br>종목을 길게 눌러 폴더를 지정하면 자동으로 집계돼요.</p>`;
+        } else if (unmappedNames.size > 0) {
+          html += `<p class="radar-note">폴더 미지정 종목 ${unmappedNames.size}개는 집계에서 제외됐어요.<br>(운동 종목 추가 시트에서 길게 눌러 폴더를 지정할 수 있어요)</p>`;
+        }
+
+        bodyEl.innerHTML = html;
+      }
+
+      function renderStats() {
+        const monthPrefix = `${today.getFullYear()}-${String(today.getMonth() + 1).padStart(2, '0')}-`;
+        const allKeys = Object.keys(logs).filter(k => Array.isArray(logs[k]) && logs[k].length > 0);
+        const thisMonthDays = allKeys.filter(k => k.startsWith(monthPrefix)).length;
+
+        let totalVolume = 0;
+        let totalSecondsAll = 0;
+        let timedDaysCount = 0;
+        const prMap = {};
+
+        allKeys.forEach(dateKey => {
+          let daySec = 0;
+          logs[dateKey].forEach(ex => {
+            daySec += Number(ex.elapsedSeconds) || 0;
+            ex.sets.forEach(s => {
+              const w = Number(s.weight) || 0;
+              const r = Number(s.reps) || 0;
+              totalVolume += w * r;
+
+              if (!prMap[ex.name] || w > prMap[ex.name].weight) {
+                prMap[ex.name] = { weight: w, reps: r, date: dateKey };
+              }
+            });
+          });
+          if (daySec > 0) {
+            totalSecondsAll += daySec;
+            timedDaysCount += 1;
+          }
+        });
+
+        document.getElementById('stat-month-days').textContent = thisMonthDays;
+        document.getElementById('stat-total-volume').textContent = totalVolume.toLocaleString();
+
+        const totalMinutes = Math.round(totalSecondsAll / 60);
+        if (totalMinutes >= 60) {
+          document.getElementById('stat-total-time').textContent = (totalMinutes / 60).toFixed(1);
+          document.getElementById('stat-total-time-unit').textContent = '시간';
+        } else {
+          document.getElementById('stat-total-time').textContent = totalMinutes;
+          document.getElementById('stat-total-time-unit').textContent = '분';
+        }
+
+        const avgMinutes = timedDaysCount > 0 ? Math.round((totalSecondsAll / timedDaysCount) / 60) : 0;
+        document.getElementById('stat-avg-time').textContent = avgMinutes;
+
+        // 방사형 그래프 렌더링
+        renderRadarSection();
+
+        const chartEl = document.getElementById('weekly-bar-chart');
+        chartEl.innerHTML = '';
+        const weeks = [];
+        for (let w = 5; w >= 0; w--) {
+          const end = new Date(today);
+          end.setDate(today.getDate() - w * 7);
+          const start = new Date(end);
+          start.setDate(end.getDate() - 6);
+
+          const startKey = toDateKey(start);
+          const endKey = toDateKey(end);
+          const count = allKeys.filter(k => k >= startKey && k <= endKey).length;
+          weeks.push({ label: w === 0 ? '이번주' : `${w}주전`, count });
+        }
+
+        const maxCount = Math.max(5, ...weeks.map(x => x.count));
+        weeks.forEach(item => {
+          const col = document.createElement('div');
+          col.className = 'bar-col';
+          const heightPct = Math.round((item.count / maxCount) * 84);
+          col.innerHTML = `
+            <div class="bar-fill ${item.count === 0 ? 'empty' : ''}" style="height: ${Math.max(8, heightPct)}px;"></div>
+            <span class="bar-label">${item.label}</span>
+          `;
+          chartEl.appendChild(col);
+        });
+
+        const prListEl = document.getElementById('pr-list-container');
+        prListEl.innerHTML = '';
+        const prEntries = Object.entries(prMap).sort((a, b) => b[1].weight - a[1].weight);
+
+        if (prEntries.length === 0) {
+          prListEl.innerHTML = `<p class="empty-hint">아직 기록된 운동 데이터가 없어요.</p>`;
+        } else {
+          prEntries.forEach(([name, info]) => {
+            const row = document.createElement('div');
+            row.className = 'pr-item';
+            row.innerHTML = `
+              <div>
+                <div class="pr-name">${escapeHtml(name)}</div>
+                <div class="pr-sub">${info.date} · ${info.reps}회 수행</div>
+              </div>
+              <div class="pr-weight">${info.weight}kg</div>
+            `;
+            prListEl.appendChild(row);
+          });
+        }
+      }
+
+      // ---------------- 5. 설정 화면 ----------------
+      let resetConfirmPending = false;
+      let resetConfirmTimer = null;
+
+      function renderSettingsView() {
+        const currentThemeObj = THEMES.find(t => t.id === settings.theme) || THEMES[0];
+        document.getElementById('settings-theme-badge').textContent = currentThemeObj.name;
+
+        const themeGrid = document.getElementById('theme-options-grid');
+        themeGrid.innerHTML = '';
+        THEMES.forEach(t => {
+          const isActive = settings.theme === t.id;
+          const borderStyle = t.border ? `border: 1.5px solid ${t.border};` : '';
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = `theme-option-card ${isActive ? 'active' : ''}`;
+          btn.innerHTML = `
+            <div class="theme-option-left">
+              <span class="theme-swatch" style="background-color: ${t.color}; ${borderStyle}">${isActive ? '✓' : ''}</span>
+              <div>
+                <div class="theme-name">${t.name}</div>
+                <div class="theme-sub">${t.sub}</div>
+              </div>
+            </div>
+          `;
+          btn.addEventListener('click', () => {
+            settings.theme = t.id;
+            saveSettings(settings);
+            applyTheme(t.id);
+            renderSettingsView();
+            showToast(`'${t.name}' 테마가 적용됐어요`);
+          });
+          themeGrid.appendChild(btn);
+        });
+
+        document.getElementById('val-defaultSets').textContent = `${settings.defaultSets}세트`;
+        document.getElementById('val-defaultWeight').textContent = `${settings.defaultWeight}kg`;
+        document.getElementById('val-defaultReps').textContent = `${settings.defaultReps}회`;
+
+        const stepOptions = [0.5, 1, 2.5, 5];
+        const stepContainer = document.getElementById('weight-step-segments');
+        stepContainer.innerHTML = '';
+        stepOptions.forEach(stepVal => {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = `segment-btn ${Number(settings.weightStep) === stepVal ? 'active' : ''}`;
+          btn.textContent = `${stepVal}kg`;
+          btn.addEventListener('click', () => {
+            settings.weightStep = stepVal;
+            saveSettings(settings);
+            renderSettingsView();
+            showToast(`무게 입력 단위가 ${stepVal}kg으로 설정됐어요`);
+          });
+          stepContainer.appendChild(btn);
+        });
+
+        const restOptions = [
+          { val: 0, label: '꺼짐' },
+          { val: 60, label: '60초' },
+          { val: 90, label: '90초' },
+          { val: 120, label: '120초' },
+          { val: 180, label: '180초' }
+        ];
+        const restContainer = document.getElementById('rest-time-segments');
+        restContainer.innerHTML = '';
+        restOptions.forEach(opt => {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = `segment-btn ${Number(settings.restSeconds) === opt.val ? 'active' : ''}`;
+          btn.textContent = opt.label;
+          btn.addEventListener('click', () => {
+            settings.restSeconds = opt.val;
+            saveSettings(settings);
+            renderSettingsView();
+            showToast(opt.val === 0 ? '자동 휴식 타이머가 꺼졌어요' : `세트 완료 시 ${opt.label} 휴식 타이머가 작동해요`);
+          });
+          restContainer.appendChild(btn);
+        });
+
+        const soundToggle = document.getElementById('toggle-rest-sound');
+        soundToggle.classList.toggle('on', Boolean(settings.soundEnabled));
+      }
+
+      document.getElementById('view-settings').addEventListener('click', (e) => {
+        const stepBtn = e.target.closest('[data-setting-step]');
+        if (stepBtn) {
+          const key = stepBtn.dataset.settingStep;
+          const delta = Number(stepBtn.dataset.delta);
+          if (key === 'defaultSets') {
+            settings.defaultSets = Math.min(8, Math.max(1, settings.defaultSets + delta));
+          } else if (key === 'defaultWeight') {
+            const stepDelta = delta > 0 ? settings.weightStep : -settings.weightStep;
+            settings.defaultWeight = Math.max(0, Math.round((settings.defaultWeight + stepDelta) * 10) / 10);
+          } else if (key === 'defaultReps') {
+            settings.defaultReps = Math.min(50, Math.max(1, settings.defaultReps + delta));
+          }
+          saveSettings(settings);
+          renderSettingsView();
+        }
+      });
+
+      document.getElementById('btn-test-rest-sound').addEventListener('click', () => {
+        playRestDoneAlert(true);
+        showToast('알림음 차임벨을 재생했어요');
+      });
+
+      document.getElementById('toggle-rest-sound').addEventListener('click', () => {
+        settings.soundEnabled = !settings.soundEnabled;
+        saveSettings(settings);
+        renderSettingsView();
+        if (settings.soundEnabled) {
+          playRestDoneAlert(true);
+          showToast('휴식 종료 알림음을 켰어요');
+        } else {
+          showToast('휴식 종료 알림음을 껐어요');
+        }
+      });
+
+      function buildBackupPayload() {
+        return JSON.stringify({
+          app: 'minimal-workout-tracker',
+          exportedAt: new Date().toISOString(),
+          logs,
+          routines,
+          library,
+          settings
+        }, null, 2);
+      }
+
+      document.getElementById('btn-export-copy').addEventListener('click', async () => {
+        const payload = buildBackupPayload();
+        try {
+          await navigator.clipboard.writeText(payload);
+          showToast('백업 데이터가 클립보드에 복사됐어요');
+        } catch (e) {
+          showToast('클립보드 복사를 지원하지 않는 환경이에요');
+        }
+      });
+
+      document.getElementById('btn-export-file').addEventListener('click', () => {
+        const payload = buildBackupPayload();
+        const blob = new Blob([payload], { type: 'application/json' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = `workout-backup-${toDateKey(new Date())}.json`;
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        URL.revokeObjectURL(url);
+        showToast('백업 JSON 파일을 저장했어요');
+      });
+
+      const importInput = document.getElementById('import-file-input');
+      document.getElementById('btn-import-file').addEventListener('click', () => {
+        importInput.value = '';
+        importInput.click();
+      });
+
+      importInput.addEventListener('change', (e) => {
+        const file = e.target.files && e.target.files[0];
+        if (!file) return;
+        const reader = new FileReader();
+        reader.onload = () => {
+          try {
+            const parsed = JSON.parse(String(reader.result));
+            if (parsed.logs && typeof parsed.logs === 'object') {
+              logs = parsed.logs;
+              saveLogs(logs);
+            }
+            if (parsed.routines && typeof parsed.routines === 'object') {
+              routines = parsed.routines;
+              saveRoutines(routines);
+            }
+            if (parsed.library && typeof parsed.library === 'object') {
+              library = parsed.library;
+              saveLibrary(library);
+            }
+            if (parsed.settings && typeof parsed.settings === 'object') {
+              settings = Object.assign({}, DEFAULT_SETTINGS, parsed.settings);
+              saveSettings(settings);
+              applyTheme(settings.theme);
+            }
+            renderSettingsView();
+            showToast('백업 데이터를 성공적으로 불러왔어요');
+          } catch (err) {
+            showToast('올바른 백업 JSON 파일이 아니에요');
+          }
+        };
+        reader.readAsText(file);
+      });
+
+      const resetBtn = document.getElementById('btn-reset-all');
+      resetBtn.addEventListener('click', () => {
+        if (!resetConfirmPending) {
+          resetConfirmPending = true;
+          resetBtn.textContent = '정말 초기화할까요? 한 번 더 누르면 삭제돼요';
+          clearTimeout(resetConfirmTimer);
+          resetConfirmTimer = setTimeout(() => {
+            resetConfirmPending = false;
+            resetBtn.textContent = '전체 데이터 초기화';
+          }, 4000);
+          return;
+        }
+        clearTimeout(resetConfirmTimer);
+        resetConfirmPending = false;
+        resetBtn.textContent = '전체 데이터 초기화';
+
+        stopRestTimer(true);
+        clearWorkoutTimerStorage();
+        localStorage.removeItem(STORAGE_KEY);
+        localStorage.removeItem(ROUTINE_KEY);
+        localStorage.removeItem(LIBRARY_KEY);
+        logs = loadLogs();
+        routines = loadRoutines();
+        library = loadLibrary();
+        showToast('모든 운동 기록과 루틴을 초기화했어요');
+        switchView('home');
+      });
+
+      // 네비게이션 연결
+      document.getElementById('btn-start-workout').addEventListener('click', openWorkoutView);
+      document.getElementById('btn-open-routine').addEventListener('click', () => switchView('routine'));
+      document.getElementById('btn-open-stats').addEventListener('click', () => switchView('stats'));
+      document.getElementById('btn-open-settings').addEventListener('click', () => switchView('settings'));
+      document.getElementById('btn-routine-back').addEventListener('click', () => switchView('home'));
+      document.getElementById('btn-workout-back').addEventListener('click', () => switchView('home'));
+      document.getElementById('btn-stats-back').addEventListener('click', () => switchView('home'));
+      document.getElementById('btn-settings-back').addEventListener('click', () => switchView('home'));
+
+      function escapeHtml(str) {
+        return String(str)
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;');
+      }
+
+      // =========================================================================
+      // 초기 부팅: 다이얼 생성 + 백그라운드 새로고침 복구
+      // =========================================================================
+      initDialWheels();
+
+      const savedWorkoutTimer = getStoredWorkoutTimer();
+      const savedRestEnd = getStoredRestEndTime();
+
+      if (savedWorkoutTimer && savedWorkoutTimer.dateKey) {
+        selectedDateKey = savedWorkoutTimer.dateKey;
+        const d = parseDateKey(selectedDateKey);
+        viewYear = d.getFullYear();
+        viewMonth = d.getMonth();
+        openWorkoutView();
+        syncTimersOnResume();
+      } else {
+        if (savedRestEnd) {
+          if (savedRestEnd <= Date.now()) {
+            completeRestTimer();
+          } else {
+            ensureRestTickLoop();
+          }
+        }
+        renderHome();
+      }
+    })();
+  </script>
+</body>
+</html>
